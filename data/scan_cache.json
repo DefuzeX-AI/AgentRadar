@@ -1436,7 +1436,7 @@
   },
   "Arindam200/awesome-ai-apps": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-29T05:29:55Z",
+    "pushed_at": "2026-12-01T21:38:22Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Arize-ai/phoenix": {
@@ -1749,8 +1749,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "c1baee898455a0c7ef52954c7d575d2dfb9f8a99",
-    "pushed_at": "2026-11-30T18:42:52Z"
+    "head_sha": "07afc3e7f3f8adbfa52b826aa5b701bb1792d5eb",
+    "pushed_at": "2026-12-02T01:22:06Z"
   },
   "Arvo-AI/aurora": {
     "analysis": {
@@ -2151,7 +2151,7 @@
   },
   "BerriAI/litellm": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T20:19:54Z",
+    "pushed_at": "2026-12-02T04:38:29Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Bessouat40/RAGLight": {
@@ -3676,8 +3676,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "ac5a77c06d54a212875b3c17249c6bb04d8e67b1",
-    "pushed_at": "2026-11-30T07:47:53Z"
+    "head_sha": "990773944870949152d9c1ec2f6133c46c92a42b",
+    "pushed_at": "2026-12-02T04:38:22Z"
   },
   "ChaitanyaEswarRajeshJakki/gemini-youtube-automation": {
     "analysis": {
@@ -10821,7 +10821,7 @@
   },
   "LearningCircuit/local-deep-research": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T20:16:16Z",
+    "pushed_at": "2026-12-02T04:32:07Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "LegalQuants/lq-ai": {
@@ -13783,8 +13783,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "aadffa3c4284877924df1b63e559ec3e8318281c",
-    "pushed_at": "2026-11-29T12:22:43Z"
+    "head_sha": "6fbea4d5f2500435ae0cd66ee9ca794d89afe927",
+    "pushed_at": "2026-12-02T04:38:31Z"
   },
   "NVlabs/SpatialClaw": {
     "analysis": {
@@ -15586,7 +15586,7 @@
   },
   "OpenPipe/ART": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T18:45:41Z",
+    "pushed_at": "2026-12-02T01:11:48Z",
     "scan_error": "GitHub rate limit requires a wait longer than 60 seconds"
   },
   "Pan-Chera/Multi-Agent-CAD": {
@@ -17044,7 +17044,7 @@
   },
   "Shubhamsaboo/awesome-llm-apps": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-29T20:52:57Z",
+    "pushed_at": "2026-12-02T02:29:14Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "SponsioLabs/Sponsio": {
@@ -21235,8 +21235,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "b081259d47280ef6465b6a3b755b3d2a45b78bb6",
-    "pushed_at": "2026-11-30T08:32:22Z"
+    "head_sha": "51a6c2d6f0779c1909b5b762cdbd2ce347c66f34",
+    "pushed_at": "2026-12-01T20:14:59Z"
   },
   "ai-christianson/RA.Aid": {
     "analysis": {
@@ -26861,7 +26861,7 @@
   },
   "bytedance/deer-flow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T16:38:23Z",
+    "pushed_at": "2026-12-02T00:42:29Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "cft0808/edict": {
@@ -27973,8 +27973,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "70a5f8dd45b5eadd6be5e3b9da74a60d58fe017b",
-    "pushed_at": "2026-11-30T06:21:35Z"
+    "head_sha": "54a6c94e865cea44ae15d62c2789e2424bb44b23",
+    "pushed_at": "2026-12-01T19:43:43Z"
   },
   "csml-rpi/Foam-Agent": {
     "analysis": {
@@ -32085,8 +32085,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "e57898e50d2183e5ac7c604cd0b3f64b5e99218a",
-    "pushed_at": "2026-11-30T20:12:18Z"
+    "head_sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2",
+    "pushed_at": "2026-12-01T19:35:40Z"
   },
   "getzep/zep": {
     "analyzer_version": 1,
@@ -33840,6 +33840,11 @@
     "head_sha": "6de4d8d8087705905cddec0246c5e69581a28034",
     "pushed_at": "2026-08-23T15:52:35Z"
   },
+  "hindsightai/hindsight": {
+    "analyzer_version": 1,
+    "pushed_at": "2026-12-01T23:01:33Z",
+    "scan_error": "download exceeds 52428800 bytes"
+  },
   "hinthornw/trustcall": {
     "analysis": {
       "agent_factories_confirmed": 0,
@@ -35017,8 +35022,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "791311099fa6c64d93427f5140699a1afa9abe00",
-    "pushed_at": "2026-11-29T09:48:05Z"
+    "head_sha": "3638b3528b15ecd5845367f6f0d50dd2c655a6aa",
+    "pushed_at": "2026-12-02T01:50:08Z"
   },
   "ilsilfverskiold/Awesome-LLM-Resources-List": {
     "analysis": {
@@ -40189,7 +40194,7 @@
           "type": "import"
         },
         {
-          "line": 76,
+          "line": 77,
           "path": "src/middleware/guardrails_middleware.py",
           "type": "import"
         },
@@ -40199,7 +40204,7 @@
           "type": "import"
         },
         {
-          "line": 23,
+          "line": 19,
           "path": "src/middleware/legal_handoff_middleware.py",
           "type": "import"
         },
@@ -40249,6 +40254,16 @@
           "type": "import"
         },
         {
+          "line": 179,
+          "path": "tests/unit/test_legal_handoff_middleware.py",
+          "type": "import"
+        },
+        {
+          "line": 289,
+          "path": "tests/unit/test_legal_handoff_middleware.py",
+          "type": "import"
+        },
+        {
           "line": 11,
           "path": "tests/unit/test_link_validation_middleware.py",
           "type": "import"
@@ -40294,2370 +40309,13 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "e80d4d0dd32d54599b5845948dbe1bfcb22e3100",
-    "pushed_at": "2026-11-30T19:01:58Z"
+    "head_sha": "b67655d2faf9f56441efdd50883c59ef3aa4fd7c",
+    "pushed_at": "2026-12-02T03:45:17Z"
   },
   "langchain-ai/deepagents": {
-    "analysis": {
-      "agent_factories_confirmed": 0,
-      "conditional_edges_confirmed": 1,
-      "direct_dependencies": [
-        "agent-client-protocol",
-        "aiohttp",
-        "aiosqlite",
-        "anyio",
-        "av",
-        "bsdiff4",
-        "datasets",
-        "daytona",
-        "deepagents",
-        "deepagents-acp",
-        "deepagents-code",
-        "discord-py",
-        "dockerfile-parse",
-        "fastapi",
-        "fastmcp",
-        "filelock",
-        "genai-prices",
-        "google-genai",
-        "harbor",
-        "harbor-langsmith",
-        "httpx",
-        "httpx2",
-        "ipykernel",
-        "jupyter",
-        "langchain",
-        "langchain-agentcore-codeinterpreter",
-        "langchain-anthropic",
-        "langchain-aws",
-        "langchain-baseten",
-        "langchain-cohere",
-        "langchain-community",
-        "langchain-core",
-        "langchain-daytona",
-        "langchain-deepseek",
-        "langchain-fireworks",
-        "langchain-google-genai",
-        "langchain-google-vertexai",
-        "langchain-groq",
-        "langchain-huggingface",
-        "langchain-ibm",
-        "langchain-litellm",
-        "langchain-meta",
-        "langchain-mistralai",
-        "langchain-modal",
-        "langchain-nvidia-ai-endpoints",
-        "langchain-nvidia-openshell",
-        "langchain-ollama",
-        "langchain-openai",
-        "langchain-openrouter",
-        "langchain-perplexity",
-        "langchain-quickjs",
-        "langchain-runloop",
-        "langchain-tavily",
-        "langchain-together",
-        "langchain-vercel-sandbox",
-        "langchain-voyageai",
-        "langchain-xai",
-        "langgraph",
-        "langgraph-checkpoint",
-        "langgraph-checkpoint-mongodb",
-        "langgraph-checkpoint-postgres",
-        "langgraph-checkpoint-sqlite",
-        "langgraph-cli",
-        "langgraph-prebuilt",
-        "langgraph-runtime-inmem",
-        "langgraph-sdk",
-        "langgraph-store-mongodb",
-        "langsmith",
-        "librosa",
-        "markdownify",
-        "matplotlib",
-        "mcp",
-        "modal",
-        "mypy",
-        "nltk",
-        "numpy",
-        "openevals",
-        "packaging",
-        "phonemizer",
-        "pillow",
-        "prompt-toolkit",
-        "psycopg",
-        "pydantic",
-        "pyperclip",
-        "pytest",
-        "python-dotenv",
-        "pyyaml",
-        "quickjs-rs",
-        "requests",
-        "rich",
-        "ruff",
-        "runloop-api-client",
-        "sentence-transformers",
-        "slack-sdk",
-        "sqlalchemy",
-        "tavily-python",
-        "textual",
-        "textual-autocomplete",
-        "textual-speedups",
-        "tiktoken",
-        "tomli-w",
-        "torch",
-        "torchaudio",
-        "transformers",
-        "tzdata",
-        "uuid-utils",
-        "uvicorn",
-        "vercel",
-        "voyageai",
-        "wcmatch"
-      ],
-      "direct_dependency_count": 110,
-      "direction": "data_sql",
-      "external_apis_confirmed": [
-        {
-          "access_model": "commercial",
-          "evidence": [
-            "dependency",
-            "import",
-            "environment_variable"
-          ],
-          "provider": "anthropic"
-        },
-        {
-          "access_model": "commercial_or_free_tier",
-          "evidence": [
-            "dependency"
-          ],
-          "provider": "fireworks"
-        },
-        {
-          "access_model": "commercial_or_free_tier",
-          "evidence": [
-            "dependency",
-            "import"
-          ],
-          "provider": "google_genai"
-        },
-        {
-          "access_model": "commercial_or_free_tier",
-          "evidence": [
-            "dependency"
-          ],
-          "provider": "groq"
-        },
-        {
-          "access_model": "commercial_or_free_tier",
-          "evidence": [
-            "dependency"
-          ],
-          "provider": "mistral"
-        },
-        {
-          "access_model": "commercial",
-          "evidence": [
-            "dependency",
-            "import",
-            "environment_variable"
-          ],
-          "provider": "openai"
-        },
-        {
-          "access_model": "commercial_or_free_tier",
-          "evidence": [
-            "dependency",
-            "import",
-            "environment_variable"
-          ],
-          "provider": "tavily"
-        }
-      ],
-      "external_apis_unknown": [
-        "LANGSMITH_GATEWAY_API_KEY",
-        "NVIDIA_API_KEY",
-        "RUNLOOP_API_KEY"
-      ],
-      "langgraph_dependency": true,
-      "langgraph_evidence": [
-        {
-          "line": 31,
-          "path": "examples/async-subagent-server/supervisor.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "examples/rubric_middleware/rubric_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 56,
-          "path": "libs/acp/deepagents_acp/server.py",
-          "type": "import"
-        },
-        {
-          "line": 57,
-          "path": "libs/acp/deepagents_acp/server.py",
-          "type": "import"
-        },
-        {
-          "line": 58,
-          "path": "libs/acp/deepagents_acp/server.py",
-          "type": "import"
-        },
-        {
-          "line": 75,
-          "path": "libs/acp/deepagents_acp/server.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/acp/examples/demo_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/acp/examples/demo_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 38,
-          "path": "libs/acp/examples/local_context.py",
-          "type": "import"
-        },
-        {
-          "line": 44,
-          "path": "libs/acp/tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 49,
-          "path": "libs/acp/tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 50,
-          "path": "libs/acp/tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 51,
-          "path": "libs/acp/tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 5,
-          "path": "libs/acp/tests/test_command_allowlist.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/acp/tests/test_model_switching.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/acp/tests/unit_tests/test_execute_permissions.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/acp/tests/unit_tests/test_execute_permissions.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/acp/tests/unit_tests/test_local_context.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/code/deepagents_code/_checkpointer_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/code/deepagents_code/_checkpointer_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 49,
-          "path": "libs/code/deepagents_code/_tracing.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/code/deepagents_code/acp.py",
-          "type": "import"
-        },
-        {
-          "line": 28,
-          "path": "libs/code/deepagents_code/acp.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/code/deepagents_code/acp.py",
-          "type": "import"
-        },
-        {
-          "line": 36,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 37,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 38,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 40,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 41,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 164,
-          "path": "libs/code/deepagents_code/agent.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/code/deepagents_code/ask_user.py",
-          "type": "import"
-        },
-        {
-          "line": 42,
-          "path": "libs/code/deepagents_code/btw.py",
-          "type": "import"
-        },
-        {
-          "line": 43,
-          "path": "libs/code/deepagents_code/btw.py",
-          "type": "import"
-        },
-        {
-          "line": 33,
-          "path": "libs/code/deepagents_code/client/non_interactive.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/code/deepagents_code/extensions/hosting.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/code/deepagents_code/git_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 41,
-          "path": "libs/code/deepagents_code/git_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 42,
-          "path": "libs/code/deepagents_code/git_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/code/deepagents_code/goal_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/code/deepagents_code/goal_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 65,
-          "path": "libs/code/deepagents_code/goal_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/code/deepagents_code/hooks/models/domain.py",
-          "type": "import"
-        },
-        {
-          "line": 48,
-          "path": "libs/code/deepagents_code/hooks/server_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 95,
-          "path": "libs/code/deepagents_code/hooks/server_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/code/deepagents_code/offload_api.py",
-          "type": "import"
-        },
-        {
-          "line": 36,
-          "path": "libs/code/deepagents_code/output_truncation.py",
-          "type": "import"
-        },
-        {
-          "line": 37,
-          "path": "libs/code/deepagents_code/reliable_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 85,
-          "path": "libs/code/deepagents_code/resume_state.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/code/deepagents_code/thread_ownership.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/code/deepagents_code/thread_ownership.py",
-          "type": "import"
-        },
-        {
-          "line": 288,
-          "path": "libs/code/deepagents_code/thread_ownership.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/code/deepagents_code/tools.py",
-          "type": "import"
-        },
-        {
-          "line": 38,
-          "path": "libs/code/tests/integration_tests/benchmarks/test_local_context_benchmarks.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/code/tests/integration_tests/benchmarks/test_thread_loading_benchmarks.py",
-          "type": "import"
-        },
-        {
-          "line": 71,
-          "path": "libs/code/tests/integration_tests/test_compact_resume.py",
-          "type": "import"
-        },
-        {
-          "line": 118,
-          "path": "libs/code/tests/integration_tests/test_offload_server_side.py",
-          "type": "import"
-        },
-        {
-          "line": 28,
-          "path": "libs/code/tests/integration_tests/test_pending_work_recovery.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/code/tests/integration_tests/test_pending_work_recovery.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/code/tests/unit_tests/hooks/test_engine.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
-          "path": "libs/code/tests/unit_tests/hooks/test_server_lifecycle.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/code/tests/unit_tests/hooks/test_server_lifecycle.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/code/tests/unit_tests/hooks/test_server_lifecycle.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/code/tests/unit_tests/skills/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/code/tests/unit_tests/skills/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/code/tests/unit_tests/skills/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/code/tests/unit_tests/skills/test_skill_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/code/tests/unit_tests/skills/test_skill_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 173,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 227,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 267,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 373,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 374,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 420,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 540,
-          "path": "libs/code/tests/unit_tests/skills/test_thread_inspector.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/code/tests/unit_tests/smoke_tests/test_system_prompt.py",
-          "type": "import"
-        },
-        {
-          "line": 6,
-          "path": "libs/code/tests/unit_tests/test_acp.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/code/tests/unit_tests/test_acp.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 28,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 3140,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 3183,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 3184,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 3210,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 4891,
-          "path": "libs/code/tests/unit_tests/test_agent.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/code/tests/unit_tests/test_agent_mcp_timeout.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/code/tests/unit_tests/test_agent_mcp_timeout.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/code/tests/unit_tests/test_ask_user_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/code/tests/unit_tests/test_ask_user_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 38,
-          "path": "libs/code/tests/unit_tests/test_auto_mode.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/code/tests/unit_tests/test_auto_mode.py",
-          "type": "import"
-        },
-        {
-          "line": 91,
-          "path": "libs/code/tests/unit_tests/test_auto_mode.py",
-          "type": "import"
-        },
-        {
-          "line": 2746,
-          "path": "libs/code/tests/unit_tests/test_auto_mode.py",
-          "type": "import"
-        },
-        {
-          "line": 2747,
-          "path": "libs/code/tests/unit_tests/test_auto_mode.py",
-          "type": "import"
-        },
-        {
-          "line": 34,
-          "path": "libs/code/tests/unit_tests/test_btw.py",
-          "type": "import"
-        },
-        {
-          "line": 52,
-          "path": "libs/code/tests/unit_tests/test_btw.py",
-          "type": "import"
-        },
-        {
-          "line": 643,
-          "path": "libs/code/tests/unit_tests/test_btw.py",
-          "type": "import"
-        },
-        {
-          "line": 727,
-          "path": "libs/code/tests/unit_tests/test_btw.py",
-          "type": "import"
-        },
-        {
-          "line": 978,
-          "path": "libs/code/tests/unit_tests/test_btw.py",
-          "type": "import"
-        },
-        {
-          "line": 1039,
-          "path": "libs/code/tests/unit_tests/test_btw.py",
-          "type": "import"
-        },
-        {
-          "line": 876,
-          "path": "libs/code/tests/unit_tests/test_cache_expiry.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/code/tests/unit_tests/test_checkpointer_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/code/tests/unit_tests/test_checkpointer_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/code/tests/unit_tests/test_checkpointer_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/code/tests/unit_tests/test_checkpointer_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/code/tests/unit_tests/test_compact_tool.py",
-          "type": "import"
-        },
-        {
-          "line": 45,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 46,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 47,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 48,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 86,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 1414,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 2909,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 2910,
-          "path": "libs/code/tests/unit_tests/test_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/code/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/code/tests/unit_tests/test_fork_goal_notice.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/code/tests/unit_tests/test_git_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/code/tests/unit_tests/test_git_trace_integration.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/code/tests/unit_tests/test_git_trace_integration.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/code/tests/unit_tests/test_goal_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/code/tests/unit_tests/test_goal_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/code/tests/unit_tests/test_goal_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 32,
-          "path": "libs/code/tests/unit_tests/test_goal_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 70,
-          "path": "libs/code/tests/unit_tests/test_goal_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/code/tests/unit_tests/test_goal_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/code/tests/unit_tests/test_groq_tool_limit.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 32,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 33,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 34,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 35,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 36,
-          "path": "libs/code/tests/unit_tests/test_js_cost_tracking.py",
-          "type": "import"
-        },
-        {
-          "line": 28,
-          "path": "libs/code/tests/unit_tests/test_local_context.py",
-          "type": "import"
-        },
-        {
-          "line": 141,
-          "path": "libs/code/tests/unit_tests/test_main_acp_mode.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/code/tests/unit_tests/test_mcp_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/code/tests/unit_tests/test_memory_guard.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/code/tests/unit_tests/test_model_retry.py",
-          "type": "import"
-        },
-        {
-          "line": 411,
-          "path": "libs/code/tests/unit_tests/test_model_retry.py",
-          "type": "import"
-        },
-        {
-          "line": 1195,
-          "path": "libs/code/tests/unit_tests/test_non_interactive.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/code/tests/unit_tests/test_offload.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/code/tests/unit_tests/test_output_truncation.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/code/tests/unit_tests/test_output_truncation.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/code/tests/unit_tests/test_provider_tool_search.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/code/tests/unit_tests/test_provider_tool_search.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/code/tests/unit_tests/test_reliable_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/code/tests/unit_tests/test_reliable_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/code/tests/unit_tests/test_reliable_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 43,
-          "path": "libs/code/tests/unit_tests/test_reliable_rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 225,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 234,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 246,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 352,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 353,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 412,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 496,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1247,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1257,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1264,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1271,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1280,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1289,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 1308,
-          "path": "libs/code/tests/unit_tests/test_remote_client.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/code/tests/unit_tests/test_sessions.py",
-          "type": "import"
-        },
-        {
-          "line": 2252,
-          "path": "libs/code/tests/unit_tests/test_sessions.py",
-          "type": "import"
-        },
-        {
-          "line": 2296,
-          "path": "libs/code/tests/unit_tests/test_sessions.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/code/tests/unit_tests/test_thread_ownership.py",
-          "type": "import"
-        },
-        {
-          "line": 202,
-          "path": "libs/code/tests/unit_tests/test_thread_ownership.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/code/tests/unit_tests/test_thread_ownership_transitions.py",
-          "type": "import"
-        },
-        {
-          "line": 93,
-          "path": "libs/code/tests/unit_tests/test_thread_ownership_transitions.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/code/tests/unit_tests/test_tracing.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/code/tests/unit_tests/test_turn_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/code/tests/unit_tests/test_turn_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/code/tests/unit_tests/test_turn_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/code/tests/unit_tests/test_turn_trace.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/code/tests/unit_tests/tui/test_textual_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/code/tests/unit_tests/tui/test_textual_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/deepagents/deepagents/backends/state.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/deepagents/deepagents/backends/state.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/deepagents/deepagents/backends/store.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/deepagents/deepagents/backends/store.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/deepagents/deepagents/backends/store.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/deepagents/deepagents/backends/store.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 28,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/deepagents/deepagents/graph.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/deepagents/deepagents/middleware/_blob_offload.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/deepagents/deepagents/middleware/_parent_notifier.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/deepagents/deepagents/middleware/_parent_notifier.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/deepagents/deepagents/middleware/_parent_notifier.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/deepagents/deepagents/middleware/_skill_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/deepagents/deepagents/middleware/_tool_exclusion.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/deepagents/deepagents/middleware/_tool_exclusion.py",
-          "type": "import"
-        },
-        {
-          "line": 49,
-          "path": "libs/deepagents/deepagents/middleware/async_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 50,
-          "path": "libs/deepagents/deepagents/middleware/async_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/deepagents/deepagents/middleware/filesystem.py",
-          "type": "import"
-        },
-        {
-          "line": 40,
-          "path": "libs/deepagents/deepagents/middleware/filesystem.py",
-          "type": "import"
-        },
-        {
-          "line": 41,
-          "path": "libs/deepagents/deepagents/middleware/filesystem.py",
-          "type": "import"
-        },
-        {
-          "line": 42,
-          "path": "libs/deepagents/deepagents/middleware/filesystem.py",
-          "type": "import"
-        },
-        {
-          "line": 43,
-          "path": "libs/deepagents/deepagents/middleware/filesystem.py",
-          "type": "import"
-        },
-        {
-          "line": 66,
-          "path": "libs/deepagents/deepagents/middleware/memory.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/deepagents/deepagents/middleware/patch_tool_calls.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/deepagents/deepagents/middleware/patch_tool_calls.py",
-          "type": "import"
-        },
-        {
-          "line": 52,
-          "path": "libs/deepagents/deepagents/middleware/rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 62,
-          "path": "libs/deepagents/deepagents/middleware/rubric.py",
-          "type": "import"
-        },
-        {
-          "line": 115,
-          "path": "libs/deepagents/deepagents/middleware/skills.py",
-          "type": "import"
-        },
-        {
-          "line": 137,
-          "path": "libs/deepagents/deepagents/middleware/skills.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/deepagents/deepagents/middleware/subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/deepagents/deepagents/middleware/subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 101,
-          "path": "libs/deepagents/deepagents/middleware/summarization.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/deepagents/deepagents/profiles/harness/_nvidia_nemotron_3_ultra.py",
-          "type": "import"
-        },
-        {
-          "line": 40,
-          "path": "libs/deepagents/deepagents/profiles/harness/_nvidia_nemotron_3_ultra.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/deepagents/tests/integration_tests/test_filesystem_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/deepagents/tests/integration_tests/test_filesystem_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/deepagents/tests/integration_tests/test_hitl.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/deepagents/tests/integration_tests/test_hitl.py",
-          "type": "import"
-        },
-        {
-          "line": 5,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_composite_backend.py",
-          "type": "import"
-        },
-        {
-          "line": 6,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_composite_backend_async.py",
-          "type": "import"
-        },
-        {
-          "line": 6,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_file_format.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_file_format.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_glob_semantics.py",
-          "type": "import"
-        },
-        {
-          "line": 5,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_store_backend.py",
-          "type": "import"
-        },
-        {
-          "line": 6,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_store_backend.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_store_backend.py",
-          "type": "import"
-        },
-        {
-          "line": 4,
-          "path": "libs/deepagents/tests/unit_tests/backends/test_store_backend_async.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/deepagents/tests/unit_tests/middleware/skill_tools_support.py",
-          "type": "import"
-        },
-        {
-          "line": 40,
-          "path": "libs/deepagents/tests/unit_tests/middleware/skill_tools_support.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_blob_offload.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_compact_tool.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_execute_route_prompt.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_filesystem_middleware_init.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_filesystem_video.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_memory_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_memory_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_memory_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_memory_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 36,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 37,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_pinned_skills.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_rubric_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 32,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_rubric_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tool_resolver.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tool_resolver.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tool_resolver.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 50,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skill_tools_payload.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skills_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skills_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skills_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skills_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skills_middleware_async.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_skills_middleware_async.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_subagent_middleware_init.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_summarization_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/deepagents/tests/unit_tests/middleware/test_tool_exclusion.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/deepagents/tests/unit_tests/smoke_tests/test_system_prompt.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/deepagents/tests/unit_tests/test_artifacts_root.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/deepagents/tests/unit_tests/test_async_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/deepagents/tests/unit_tests/test_async_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/deepagents/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 28,
-          "path": "libs/deepagents/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/deepagents/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/deepagents/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/deepagents/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 32,
-          "path": "libs/deepagents/tests/unit_tests/test_end_to_end.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/deepagents/tests/unit_tests/test_eviction_replay.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/deepagents/tests/unit_tests/test_eviction_replay.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/deepagents/tests/unit_tests/test_file_system_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/deepagents/tests/unit_tests/test_file_system_tools_async.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/deepagents/tests/unit_tests/test_messages_reducer.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/deepagents/tests/unit_tests/test_messages_reducer.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/deepagents/tests/unit_tests/test_messages_reducer.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/deepagents/tests/unit_tests/test_messages_reducer.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware_async.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware_async.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/deepagents/tests/unit_tests/test_middleware_async.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/deepagents/tests/unit_tests/test_permissions.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/deepagents/tests/unit_tests/test_subagent_refusal.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/deepagents/tests/unit_tests/test_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/deepagents/tests/unit_tests/test_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/deepagents/tests/unit_tests/test_subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/deepagents/tests/utils.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/evals/tests/evals/external_benchmarks.py",
-          "type": "import"
-        },
-        {
-          "line": 33,
-          "path": "libs/evals/tests/evals/external_benchmarks.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/evals/tests/evals/memory_agent_bench/test_memory_agent_bench.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
-          "path": "libs/evals/tests/evals/tau2_airline/runner.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/evals/tests/evals/tau2_airline/test_tau2_airline.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/evals/tests/evals/test_goal_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/evals/tests/evals/test_goal_tools.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/evals/tests/evals/test_memory.py",
-          "type": "import"
-        },
-        {
-          "line": 29,
-          "path": "libs/evals/tests/evals/test_summarization.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/evals/tests/evals/test_tool_selection.py",
-          "type": "import"
-        },
-        {
-          "line": 23,
-          "path": "libs/evals/tests/evals/test_tool_usage_incident_graph.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/evals/tests/evals/utils.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/partners/quickjs/langchain_quickjs/_format.py",
-          "type": "import"
-        },
-        {
-          "line": 38,
-          "path": "libs/partners/quickjs/langchain_quickjs/_ptc.py",
-          "type": "import"
-        },
-        {
-          "line": 39,
-          "path": "libs/partners/quickjs/langchain_quickjs/_ptc.py",
-          "type": "import"
-        },
-        {
-          "line": 40,
-          "path": "libs/partners/quickjs/langchain_quickjs/_ptc.py",
-          "type": "import"
-        },
-        {
-          "line": 50,
-          "path": "libs/partners/quickjs/langchain_quickjs/_ptc.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/partners/quickjs/langchain_quickjs/_repl.py",
-          "type": "import"
-        },
-        {
-          "line": 65,
-          "path": "libs/partners/quickjs/langchain_quickjs/_repl.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/partners/quickjs/langchain_quickjs/_subagent.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/partners/quickjs/langchain_quickjs/middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/partners/quickjs/langchain_quickjs/middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 35,
-          "path": "libs/partners/quickjs/langchain_quickjs/middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/partners/quickjs/tests/integration_tests/test_postgres.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_end_to_end_async.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_end_to_end_async.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_fs.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_ptc.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_repl_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_repl_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_slot_cleanup.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_slot_cleanup.py",
-          "type": "import"
-        },
-        {
-          "line": 135,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_snapshot.py",
-          "type": "import"
-        },
-        {
-          "line": 505,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_snapshot.py",
-          "type": "import"
-        },
-        {
-          "line": 546,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_snapshot.py",
-          "type": "import"
-        },
-        {
-          "line": 943,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_snapshot.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_snapshot_persistence.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_subagent_events.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_subagent_replay.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_subagent_replay.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/partners/quickjs/tests/unit_tests/test_subagent_replay.py",
-          "type": "import"
-        },
-        {
-          "line": 45,
-          "path": "libs/talon/deepagents_talon/__main__.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/talon/deepagents_talon/archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/talon/deepagents_talon/archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/talon/deepagents_talon/archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/talon/deepagents_talon/background.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/talon/deepagents_talon/context_doctor.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/talon/deepagents_talon/history_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
-          "path": "libs/talon/deepagents_talon/history_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "libs/talon/deepagents_talon/history_postgres.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/talon/deepagents_talon/history_prepared_store.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/talon/deepagents_talon/history_prepared_store.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/talon/deepagents_talon/history_vector_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
-          "path": "libs/talon/deepagents_talon/history_vector_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/talon/deepagents_talon/history_vectors.py",
-          "type": "import"
-        },
-        {
-          "line": 30,
-          "path": "libs/talon/deepagents_talon/history_vectors.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/talon/deepagents_talon/memory.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/talon/deepagents_talon/messaging.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/talon/deepagents_talon/result_paging.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/deepagents_talon/sqlite_history.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/talon/deepagents_talon/sqlite_history.py",
-          "type": "import"
-        },
-        {
-          "line": 44,
-          "path": "libs/talon/deepagents_talon/store_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/talon/deepagents_talon/store_records.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
-          "path": "libs/talon/deepagents_talon/store_records.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/talon/deepagents_talon/subagent_control.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/talon/deepagents_talon/subagent_control.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/talon/deepagents_talon/subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/talon/deepagents_talon/subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 41,
-          "path": "libs/talon/deepagents_talon/subagents.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/talon/tests/archive_helpers.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/talon/tests/archive_helpers.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/talon/tests/integration_tests/test_discord_host.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/talon/tests/test_host.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "libs/talon/tests/test_host.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/test_main.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "libs/talon/tests/test_runtime.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "libs/talon/tests/test_runtime.py",
-          "type": "import"
-        },
-        {
-          "line": 21,
-          "path": "libs/talon/tests/test_runtime.py",
-          "type": "import"
-        },
-        {
-          "line": 42,
-          "path": "libs/talon/tests/test_runtime.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/talon/tests/unit_tests/test_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/talon/tests/unit_tests/test_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/talon/tests/unit_tests/test_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/talon/tests/unit_tests/test_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/talon/tests/unit_tests/test_archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/talon/tests/unit_tests/test_archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/talon/tests/unit_tests/test_archive_saver.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/talon/tests/unit_tests/test_archive_search.py",
-          "type": "import"
-        },
-        {
-          "line": 16,
-          "path": "libs/talon/tests/unit_tests/test_background.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/talon/tests/unit_tests/test_background_runtime.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/talon/tests/unit_tests/test_checkpoint_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_checkpoint_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_conversation_deletion.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_conversation_deletion.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/talon/tests/unit_tests/test_conversation_deletion.py",
-          "type": "import"
-        },
-        {
-          "line": 15,
-          "path": "libs/talon/tests/unit_tests/test_history_backends.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_history_content.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_history_content.py",
-          "type": "import"
-        },
-        {
-          "line": 22,
-          "path": "libs/talon/tests/unit_tests/test_history_content.py",
-          "type": "import"
-        },
-        {
-          "line": 535,
-          "path": "libs/talon/tests/unit_tests/test_history_profiles.py",
-          "type": "import"
-        },
-        {
-          "line": 639,
-          "path": "libs/talon/tests/unit_tests/test_history_profiles.py",
-          "type": "import"
-        },
-        {
-          "line": 661,
-          "path": "libs/talon/tests/unit_tests/test_history_profiles.py",
-          "type": "import"
-        },
-        {
-          "line": 677,
-          "path": "libs/talon/tests/unit_tests/test_history_profiles.py",
-          "type": "import"
-        },
-        {
-          "line": 733,
-          "path": "libs/talon/tests/unit_tests/test_history_profiles.py",
-          "type": "import"
-        },
-        {
-          "line": 760,
-          "path": "libs/talon/tests/unit_tests/test_history_profiles.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "libs/talon/tests/unit_tests/test_history_vectors.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/talon/tests/unit_tests/test_history_vectors.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/talon/tests/unit_tests/test_history_vectors.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_history_visibility.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_history_visibility.py",
-          "type": "import"
-        },
-        {
-          "line": 25,
-          "path": "libs/talon/tests/unit_tests/test_mcp_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 26,
-          "path": "libs/talon/tests/unit_tests/test_mcp_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "libs/talon/tests/unit_tests/test_mcp_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 48,
-          "path": "libs/talon/tests/unit_tests/test_mcp_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_media_blobs.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_memory_reload.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "libs/talon/tests/unit_tests/test_messaging.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "libs/talon/tests/unit_tests/test_messaging.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_scheduled_history.py",
-          "type": "import"
-        },
-        {
-          "line": 7,
-          "path": "libs/talon/tests/unit_tests/test_skill_reload.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_store_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_store_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/talon/tests/unit_tests/test_store_archive.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_subagent_reload.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_subagent_reload.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/talon/tests/unit_tests/test_tool_approval_batch.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "libs/talon/tests/unit_tests/test_tool_approval_batch.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/talon/tests/unit_tests/test_tool_approval_batch.py",
-          "type": "import"
-        }
-      ],
-      "langgraph_status": "confirmed",
-      "node_names_confirmed": [
-        "model",
-        "tools",
-        "hook",
-        "step",
-        "batch",
-        "echo",
-        "exercise",
-        "exercise",
-        "echo",
-        "agent_a",
-        "agent_b",
-        "agent",
-        "reply",
-        "generate",
-        "work",
-        "model",
-        "model",
-        "process",
-        "work",
-        "post_work_hook",
-        "reply",
-        "agent",
-        "agent",
-        "agent",
-        "agent",
-        "model",
-        "tools",
-        "reply",
-        "reply",
-        "reply",
-        "reply",
-        "reply",
-        "reply",
-        "tools",
-        "reply",
-        "reply",
-        "reply",
-        "reply",
-        "reply"
-      ],
-      "nodes_confirmed": 39,
-      "nodes_dynamic_unknown": true,
-      "project_kind": "agent_project",
-      "state_field_names_confirmed": [
-        "completed",
-        "custom_field",
-        "messages",
-        "value"
-      ],
-      "state_fields_confirmed": 4,
-      "state_fields_unknown": true,
-      "subagent_names_confirmed": [],
-      "subagents_confirmed": 0,
-      "subagents_unknown": true,
-      "subgraphs_confirmed": 0,
-      "tutorial_only": false
-    },
     "analyzer_version": 1,
-    "head_sha": "f3f2bec741aa14b289b04b193d8e1dc83c0a172a",
-    "pushed_at": "2026-11-30T19:30:33Z"
+    "pushed_at": "2026-12-02T04:36:12Z",
+    "scan_error": "selected source exceeds scan size limit"
   },
   "langchain-ai/langchain": {
     "analysis": {
@@ -42679,6 +40337,7 @@
         "httpx2",
         "huggingface-hub",
         "jsonpatch",
+        "jsonpointer",
         "langchain",
         "langchain-anthropic",
         "langchain-aws",
@@ -42733,7 +40392,7 @@
         "uuid-utils",
         "vcrpy"
       ],
-      "direct_dependency_count": 68,
+      "direct_dependency_count": 69,
       "direction": "rag_knowledge",
       "external_apis_confirmed": [
         {
@@ -43699,8 +41358,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "1b7450c8f3708b90dee1954f3bbc453d364f4c5d",
-    "pushed_at": "2026-11-30T19:46:11Z"
+    "head_sha": "f52d748abe5d74780004cdbf5824a79be329e8c5",
+    "pushed_at": "2026-12-02T02:21:26Z"
   },
   "langchain-ai/langchain-aws": {
     "analysis": {
@@ -45324,11 +42983,6 @@
           "type": "import"
         },
         {
-          "line": 19,
-          "path": "libs/checkpoint/langgraph/checkpoint/base/__init__.py",
-          "type": "import"
-        },
-        {
           "line": 20,
           "path": "libs/checkpoint/langgraph/checkpoint/base/__init__.py",
           "type": "import"
@@ -45345,6 +42999,11 @@
         },
         {
           "line": 23,
+          "path": "libs/checkpoint/langgraph/checkpoint/base/__init__.py",
+          "type": "import"
+        },
+        {
+          "line": 24,
           "path": "libs/checkpoint/langgraph/checkpoint/base/__init__.py",
           "type": "import"
         },
@@ -45739,7 +43398,7 @@
           "type": "import"
         },
         {
-          "line": 12,
+          "line": 21,
           "path": "libs/langgraph/langgraph/_internal/_fields.py",
           "type": "import"
         },
@@ -45789,12 +43448,12 @@
           "type": "import"
         },
         {
-          "line": 20,
+          "line": 22,
           "path": "libs/langgraph/langgraph/_internal/_serde.py",
           "type": "import"
         },
         {
-          "line": 25,
+          "line": 27,
           "path": "libs/langgraph/langgraph/_internal/_serde.py",
           "type": "import"
         },
@@ -45854,27 +43513,27 @@
           "type": "import"
         },
         {
+          "line": 6,
+          "path": "libs/langgraph/langgraph/channels/any_value.py",
+          "type": "import"
+        },
+        {
+          "line": 7,
+          "path": "libs/langgraph/langgraph/channels/any_value.py",
+          "type": "import"
+        },
+        {
           "line": 8,
           "path": "libs/langgraph/langgraph/channels/any_value.py",
           "type": "import"
         },
         {
-          "line": 9,
-          "path": "libs/langgraph/langgraph/channels/any_value.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/langgraph/langgraph/channels/any_value.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
+          "line": 7,
           "path": "libs/langgraph/langgraph/channels/base.py",
           "type": "import"
         },
         {
-          "line": 10,
+          "line": 8,
           "path": "libs/langgraph/langgraph/channels/base.py",
           "type": "import"
         },
@@ -45884,6 +43543,11 @@
           "type": "import"
         },
         {
+          "line": 7,
+          "path": "libs/langgraph/langgraph/channels/binop.py",
+          "type": "import"
+        },
+        {
           "line": 8,
           "path": "libs/langgraph/langgraph/channels/binop.py",
           "type": "import"
@@ -45899,12 +43563,7 @@
           "type": "import"
         },
         {
-          "line": 11,
-          "path": "libs/langgraph/langgraph/channels/binop.py",
-          "type": "import"
-        },
-        {
-          "line": 17,
+          "line": 16,
           "path": "libs/langgraph/langgraph/channels/binop.py",
           "type": "import"
         },
@@ -45915,6 +43574,11 @@
         },
         {
           "line": 9,
+          "path": "libs/langgraph/langgraph/channels/delta.py",
+          "type": "import"
+        },
+        {
+          "line": 11,
           "path": "libs/langgraph/langgraph/channels/delta.py",
           "type": "import"
         },
@@ -45934,38 +43598,43 @@
           "type": "import"
         },
         {
-          "line": 15,
-          "path": "libs/langgraph/langgraph/channels/delta.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
+          "line": 6,
           "path": "libs/langgraph/langgraph/channels/ephemeral_value.py",
           "type": "import"
         },
         {
-          "line": 9,
-          "path": "libs/langgraph/langgraph/channels/ephemeral_value.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
+          "line": 7,
           "path": "libs/langgraph/langgraph/channels/ephemeral_value.py",
           "type": "import"
         },
         {
           "line": 8,
+          "path": "libs/langgraph/langgraph/channels/ephemeral_value.py",
+          "type": "import"
+        },
+        {
+          "line": 6,
           "path": "libs/langgraph/langgraph/channels/last_value.py",
           "type": "import"
         },
         {
-          "line": 9,
+          "line": 7,
           "path": "libs/langgraph/langgraph/channels/last_value.py",
           "type": "import"
         },
         {
-          "line": 10,
+          "line": 8,
           "path": "libs/langgraph/langgraph/channels/last_value.py",
+          "type": "import"
+        },
+        {
+          "line": 4,
+          "path": "libs/langgraph/langgraph/channels/named_barrier_value.py",
+          "type": "import"
+        },
+        {
+          "line": 5,
+          "path": "libs/langgraph/langgraph/channels/named_barrier_value.py",
           "type": "import"
         },
         {
@@ -45974,13 +43643,13 @@
           "type": "import"
         },
         {
+          "line": 6,
+          "path": "libs/langgraph/langgraph/channels/topic.py",
+          "type": "import"
+        },
+        {
           "line": 7,
-          "path": "libs/langgraph/langgraph/channels/named_barrier_value.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "libs/langgraph/langgraph/channels/named_barrier_value.py",
+          "path": "libs/langgraph/langgraph/channels/topic.py",
           "type": "import"
         },
         {
@@ -45989,13 +43658,13 @@
           "type": "import"
         },
         {
-          "line": 9,
-          "path": "libs/langgraph/langgraph/channels/topic.py",
+          "line": 6,
+          "path": "libs/langgraph/langgraph/channels/untracked_value.py",
           "type": "import"
         },
         {
-          "line": 10,
-          "path": "libs/langgraph/langgraph/channels/topic.py",
+          "line": 7,
+          "path": "libs/langgraph/langgraph/channels/untracked_value.py",
           "type": "import"
         },
         {
@@ -46004,13 +43673,8 @@
           "type": "import"
         },
         {
-          "line": 9,
-          "path": "libs/langgraph/langgraph/channels/untracked_value.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "libs/langgraph/langgraph/channels/untracked_value.py",
+          "line": 5,
+          "path": "libs/langgraph/langgraph/config.py",
           "type": "import"
         },
         {
@@ -46019,12 +43683,7 @@
           "type": "import"
         },
         {
-          "line": 9,
-          "path": "libs/langgraph/langgraph/config.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
+          "line": 8,
           "path": "libs/langgraph/langgraph/config.py",
           "type": "import"
         },
@@ -46244,47 +43903,32 @@
           "type": "import"
         },
         {
-          "line": 29,
+          "line": 32,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 30,
+          "line": 33,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 31,
+          "line": 34,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 35,
+          "line": 38,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 36,
+          "line": 39,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 43,
-          "path": "libs/langgraph/langgraph/graph/state.py",
-          "type": "import"
-        },
-        {
-          "line": 48,
-          "path": "libs/langgraph/langgraph/graph/state.py",
-          "type": "import"
-        },
-        {
-          "line": 49,
-          "path": "libs/langgraph/langgraph/graph/state.py",
-          "type": "import"
-        },
-        {
-          "line": 50,
+          "line": 46,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
@@ -46324,57 +43968,72 @@
           "type": "import"
         },
         {
-          "line": 61,
+          "line": 58,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 62,
+          "line": 59,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 68,
+          "line": 60,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 69,
+          "line": 64,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 70,
+          "line": 65,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 74,
+          "line": 71,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 75,
+          "line": 72,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 76,
+          "line": 73,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 81,
+          "line": 77,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 92,
+          "line": 78,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
         {
-          "line": 93,
+          "line": 79,
+          "path": "libs/langgraph/langgraph/graph/state.py",
+          "type": "import"
+        },
+        {
+          "line": 84,
+          "path": "libs/langgraph/langgraph/graph/state.py",
+          "type": "import"
+        },
+        {
+          "line": 95,
+          "path": "libs/langgraph/langgraph/graph/state.py",
+          "type": "import"
+        },
+        {
+          "line": 96,
           "path": "libs/langgraph/langgraph/graph/state.py",
           "type": "import"
         },
@@ -46709,22 +44368,17 @@
           "type": "import"
         },
         {
-          "line": 26,
-          "path": "libs/langgraph/langgraph/pregel/_loop.py",
-          "type": "import"
-        },
-        {
           "line": 27,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 36,
+          "line": 28,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 39,
+          "line": 37,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
@@ -46734,7 +44388,7 @@
           "type": "import"
         },
         {
-          "line": 65,
+          "line": 41,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
@@ -46754,7 +44408,7 @@
           "type": "import"
         },
         {
-          "line": 73,
+          "line": 69,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
@@ -46784,32 +44438,32 @@
           "type": "import"
         },
         {
-          "line": 83,
+          "line": 79,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 87,
+          "line": 84,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 101,
+          "line": 88,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 115,
+          "line": 102,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 120,
+          "line": 116,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
         {
-          "line": 127,
+          "line": 121,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
@@ -46834,7 +44488,7 @@
           "type": "import"
         },
         {
-          "line": 136,
+          "line": 132,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
@@ -46845,6 +44499,11 @@
         },
         {
           "line": 138,
+          "path": "libs/langgraph/langgraph/pregel/_loop.py",
+          "type": "import"
+        },
+        {
+          "line": 139,
           "path": "libs/langgraph/langgraph/pregel/_loop.py",
           "type": "import"
         },
@@ -47189,22 +44848,17 @@
           "type": "import"
         },
         {
-          "line": 46,
-          "path": "libs/langgraph/langgraph/pregel/main.py",
-          "type": "import"
-        },
-        {
           "line": 47,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 53,
+          "line": 48,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 57,
+          "line": 54,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47214,12 +44868,12 @@
           "type": "import"
         },
         {
-          "line": 66,
+          "line": 59,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 91,
+          "line": 67,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47229,12 +44883,12 @@
           "type": "import"
         },
         {
-          "line": 96,
+          "line": 93,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 103,
+          "line": 97,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47249,7 +44903,7 @@
           "type": "import"
         },
         {
-          "line": 111,
+          "line": 106,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47279,7 +44933,7 @@
           "type": "import"
         },
         {
-          "line": 123,
+          "line": 117,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47289,7 +44943,7 @@
           "type": "import"
         },
         {
-          "line": 132,
+          "line": 125,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47299,7 +44953,7 @@
           "type": "import"
         },
         {
-          "line": 148,
+          "line": 134,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47314,12 +44968,12 @@
           "type": "import"
         },
         {
-          "line": 154,
+          "line": 151,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 159,
+          "line": 155,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47349,7 +45003,7 @@
           "type": "import"
         },
         {
-          "line": 168,
+          "line": 165,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47374,7 +45028,7 @@
           "type": "import"
         },
         {
-          "line": 179,
+          "line": 173,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47394,12 +45048,12 @@
           "type": "import"
         },
         {
-          "line": 188,
+          "line": 183,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 204,
+          "line": 189,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -47409,17 +45063,22 @@
           "type": "import"
         },
         {
-          "line": 11,
+          "line": 206,
+          "path": "libs/langgraph/langgraph/pregel/main.py",
+          "type": "import"
+        },
+        {
+          "line": 10,
           "path": "libs/langgraph/langgraph/pregel/protocol.py",
           "type": "import"
         },
         {
-          "line": 20,
+          "line": 19,
           "path": "libs/langgraph/langgraph/pregel/protocol.py",
           "type": "import"
         },
         {
-          "line": 25,
+          "line": 26,
           "path": "libs/langgraph/langgraph/pregel/remote.py",
           "type": "import"
         },
@@ -47589,7 +45248,7 @@
           "type": "import"
         },
         {
-          "line": 22,
+          "line": 23,
           "path": "libs/langgraph/langgraph/types.py",
           "type": "import"
         },
@@ -48684,12 +46343,12 @@
           "type": "import"
         },
         {
-          "line": 3,
+          "line": 5,
           "path": "libs/langgraph/tests/test_managed_values.py",
           "type": "import"
         },
         {
-          "line": 4,
+          "line": 6,
           "path": "libs/langgraph/tests/test_managed_values.py",
           "type": "import"
         },
@@ -48844,17 +46503,12 @@
           "type": "import"
         },
         {
-          "line": 40,
-          "path": "libs/langgraph/tests/test_pregel_async.py",
-          "type": "import"
-        },
-        {
           "line": 41,
           "path": "libs/langgraph/tests/test_pregel_async.py",
           "type": "import"
         },
         {
-          "line": 48,
+          "line": 42,
           "path": "libs/langgraph/tests/test_pregel_async.py",
           "type": "import"
         },
@@ -48874,7 +46528,7 @@
           "type": "import"
         },
         {
-          "line": 57,
+          "line": 52,
           "path": "libs/langgraph/tests/test_pregel_async.py",
           "type": "import"
         },
@@ -48909,7 +46563,7 @@
           "type": "import"
         },
         {
-          "line": 69,
+          "line": 64,
           "path": "libs/langgraph/tests/test_pregel_async.py",
           "type": "import"
         },
@@ -48945,6 +46599,11 @@
         },
         {
           "line": 76,
+          "path": "libs/langgraph/tests/test_pregel_async.py",
+          "type": "import"
+        },
+        {
+          "line": 77,
           "path": "libs/langgraph/tests/test_pregel_async.py",
           "type": "import"
         },
@@ -49259,7 +46918,7 @@
           "type": "import"
         },
         {
-          "line": 12,
+          "line": 22,
           "path": "libs/langgraph/tests/test_serde_allowlist.py",
           "type": "import"
         },
@@ -49769,22 +47428,12 @@
           "type": "import"
         },
         {
-          "line": 29,
+          "line": 31,
           "path": "libs/langgraph/tests/test_utils.py",
           "type": "import"
         },
         {
-          "line": 37,
-          "path": "libs/langgraph/tests/test_utils.py",
-          "type": "import"
-        },
-        {
-          "line": 42,
-          "path": "libs/langgraph/tests/test_utils.py",
-          "type": "import"
-        },
-        {
-          "line": 43,
+          "line": 39,
           "path": "libs/langgraph/tests/test_utils.py",
           "type": "import"
         },
@@ -49795,6 +47444,16 @@
         },
         {
           "line": 45,
+          "path": "libs/langgraph/tests/test_utils.py",
+          "type": "import"
+        },
+        {
+          "line": 46,
+          "path": "libs/langgraph/tests/test_utils.py",
+          "type": "import"
+        },
+        {
+          "line": 47,
           "path": "libs/langgraph/tests/test_utils.py",
           "type": "import"
         },
@@ -49836,11 +47495,6 @@
         {
           "line": 12,
           "path": "libs/prebuilt/langgraph/prebuilt/_tool_call_transformer.py",
-          "type": "import"
-        },
-        {
-          "line": 32,
-          "path": "libs/prebuilt/langgraph/prebuilt/chat_agent_executor.py",
           "type": "import"
         },
         {
@@ -49899,7 +47553,12 @@
           "type": "import"
         },
         {
-          "line": 47,
+          "line": 44,
+          "path": "libs/prebuilt/langgraph/prebuilt/chat_agent_executor.py",
+          "type": "import"
+        },
+        {
+          "line": 48,
           "path": "libs/prebuilt/langgraph/prebuilt/chat_agent_executor.py",
           "type": "import"
         },
@@ -50054,17 +47713,17 @@
           "type": "import"
         },
         {
+          "line": 21,
+          "path": "libs/prebuilt/tests/test_injected_state_not_required.py",
+          "type": "import"
+        },
+        {
           "line": 22,
           "path": "libs/prebuilt/tests/test_injected_state_not_required.py",
           "type": "import"
         },
         {
           "line": 23,
-          "path": "libs/prebuilt/tests/test_injected_state_not_required.py",
-          "type": "import"
-        },
-        {
-          "line": 24,
           "path": "libs/prebuilt/tests/test_injected_state_not_required.py",
           "type": "import"
         },
@@ -52034,8 +49693,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "3e3dbd42c5329dd404669ccd923c005c814bee3a",
-    "pushed_at": "2026-11-30T19:13:38Z"
+    "head_sha": "a43e9586aea6886f0e447510c919e5befdc2f1eb",
+    "pushed_at": "2026-12-02T03:55:36Z"
   },
   "langchain-ai/langgraph-bigtool": {
     "analysis": {
@@ -52892,7 +50551,22 @@
           "type": "import"
         },
         {
-          "line": 51,
+          "line": 23,
+          "path": "mda/rt/message_times.py",
+          "type": "import"
+        },
+        {
+          "line": 24,
+          "path": "mda/rt/message_times.py",
+          "type": "import"
+        },
+        {
+          "line": 25,
+          "path": "mda/rt/message_times.py",
+          "type": "import"
+        },
+        {
+          "line": 53,
           "path": "mda/rt/model_calls.py",
           "type": "import"
         },
@@ -52987,12 +50661,12 @@
           "type": "import"
         },
         {
-          "line": 2503,
+          "line": 2498,
           "path": "mda/tests/test_backend_calls.py",
           "type": "import"
         },
         {
-          "line": 3219,
+          "line": 3275,
           "path": "mda/tests/test_backend_calls.py",
           "type": "import"
         },
@@ -53012,7 +50686,12 @@
           "type": "import"
         },
         {
-          "line": 40,
+          "line": 9,
+          "path": "mda/tests/test_message_times.py",
+          "type": "import"
+        },
+        {
+          "line": 41,
           "path": "mda/tests/test_model_calls.py",
           "type": "import"
         },
@@ -53112,7 +50791,7 @@
           "type": "import"
         },
         {
-          "line": 50,
+          "line": 48,
           "path": "openswe/agent_api/run_calls.py",
           "type": "import"
         },
@@ -53227,16 +50906,6 @@
           "type": "import"
         },
         {
-          "line": 36,
-          "path": "openswe/middleware/transcript.py",
-          "type": "import"
-        },
-        {
-          "line": 37,
-          "path": "openswe/middleware/transcript.py",
-          "type": "import"
-        },
-        {
           "line": 15,
           "path": "openswe/middleware/workflow_push_guard.py",
           "type": "import"
@@ -53329,11 +50998,6 @@
         {
           "line": 9,
           "path": "openswe/tasks/service.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "openswe/threads/blobs.py",
           "type": "import"
         },
         {
@@ -53527,47 +51191,47 @@
           "type": "import"
         },
         {
-          "line": 107,
+          "line": 110,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 108,
+          "line": 111,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 154,
+          "line": 157,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 155,
+          "line": 158,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 747,
+          "line": 764,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 1523,
+          "line": 1575,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 1524,
+          "line": 1576,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 1554,
+          "line": 1606,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
         {
-          "line": 1651,
+          "line": 1703,
           "path": "tests/reviewer/test_agent_api.py",
           "type": "import"
         },
@@ -53577,7 +51241,7 @@
           "type": "import"
         },
         {
-          "line": 81,
+          "line": 82,
           "path": "tests/reviewer/test_review_scout_launch.py",
           "type": "import"
         },
@@ -53638,8 +51302,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "513211fbc40e7829ad43cbf69dfda6be3bcab48e",
-    "pushed_at": "2026-11-30T20:14:16Z"
+    "head_sha": "840b581ea62914e6903d4f05e2d5fcacd8d7a8fb",
+    "pushed_at": "2026-12-02T04:31:31Z"
   },
   "langchain-ai/openevals": {
     "analysis": {
@@ -58619,8 +56283,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "3233be2338816257700a8dbdf531a21b9f359582",
-    "pushed_at": "2026-11-24T10:29:49Z"
+    "head_sha": "fcb9590f729f788475b64b99b106148ae6d1e5d0",
+    "pushed_at": "2026-12-01T23:29:19Z"
   },
   "midodimori/langrepl": {
     "analysis": {
@@ -59088,7 +56752,7 @@
   },
   "mlflow/mlflow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T19:36:57Z",
+    "pushed_at": "2026-12-02T03:49:10Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "modelscope/easydistill": {
@@ -67113,7 +64777,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "4092c98335ca4c18175b534cd4e3a5565f06f556",
-    "pushed_at": "2026-11-25T23:36:40Z"
+    "pushed_at": "2026-12-01T23:56:40Z"
   },
   "ro-anderson/multi-agent-rag-customer-support": {
     "analysis": {
@@ -72856,8 +70520,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "184b7d96a99b5d1849e59c4c36c474f4e4213ffa",
-    "pushed_at": "2026-11-30T19:27:36Z"
+    "head_sha": "b870d8afabc40dc804cbdf3601be73cd20d5db3b",
+    "pushed_at": "2026-12-01T20:46:28Z"
   },
   "trpc-group/trpc-agent-python": {
     "analysis": {
@@ -75224,7 +72888,7 @@
   },
   "volcengine/OpenViking": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T15:10:31Z",
+    "pushed_at": "2026-12-02T04:10:18Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "vstorm-co/full-stack-ai-agent-template": {
@@ -76425,7 +74089,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "c285428fce3da53b9a3b0c5ef3594310046a2b52",
-    "pushed_at": "2026-11-30T01:02:44Z"
+    "pushed_at": "2026-12-02T01:13:15Z"
   },
   "wjayesh/mahilo": {
     "analysis": {
@@ -76994,6 +74658,11 @@
           "type": "import"
         },
         {
+          "line": 9,
+          "path": "backend/test/integration/services/test_session_stream_metrics.py",
+          "type": "import"
+        },
+        {
           "line": 18,
           "path": "backend/test/integration/services/test_state_reader_interrupt_integration.py",
           "type": "import"
@@ -77089,7 +74758,7 @@
           "type": "import"
         },
         {
-          "line": 186,
+          "line": 192,
           "path": "backend/test/unit/agents/test_summary_graph_config.py",
           "type": "import"
         },
@@ -77391,6 +75060,8 @@
         "panel",
         "increment",
         "bump",
+        "tool",
+        "model",
         "approval",
         "done",
         "approval",
@@ -77406,7 +75077,7 @@
         "questions",
         "done"
       ],
-      "nodes_confirmed": 19,
+      "nodes_confirmed": 21,
       "nodes_dynamic_unknown": true,
       "project_kind": "agent_project",
       "state_field_names_confirmed": [
@@ -77433,8 +75104,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "dc43d8354a6ed24b25b50068f694a762f05d1811",
-    "pushed_at": "2026-11-30T07:11:52Z"
+    "head_sha": "a81f63b6cb5362ff1260519d03f27a575c8c3f27",
+    "pushed_at": "2026-12-01T17:58:49Z"
   },
   "xiongQvQ/AI_Find_Customer": {
     "analysis": {
@@ -78701,7 +76372,7 @@
   },
   "zenml-io/zenml": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-05T09:42:40Z",
+    "pushed_at": "2026-12-02T02:03:30Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "zezhishao/DailyArXiv": {
