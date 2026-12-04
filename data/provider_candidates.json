@@ -354,6 +354,12 @@
     ]
   },
   {
+    "signal": "LANGSMITH_GATEWAY_API_KEY",
+    "repositories": [
+      "langchain-ai/open-swe"
+    ]
+  },
+  {
     "signal": "LANGSMITH_PROMPT_API_KEY",
     "repositories": [
       "langchain-ai/chat-langchain"
