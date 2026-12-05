@@ -3,14 +3,30 @@
     "repo": "NandhaKishorM/laya",
     "url": "https://github.com/NandhaKishorM/laya",
     "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "github_stars": 36176,
-    "github_forks": 3233,
+    "github_stars": 36196,
+    "github_forks": 3234,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-02T19:30:26Z",
+    "last_push": "2026-12-05T16:22:20Z",
     "head_sha": "a105ae3e720666d8b75907ce2e77576344829718",
-    "agent_factories_confirmed": 0,
-    "conditional_edges_confirmed": 0,
+    "langgraph_status": "confirmed",
+    "langgraph_evidence": [
+      {
+        "type": "import",
+        "path": "examples/langchain_quickstart.py",
+        "line": 100
+      },
+      {
+        "type": "import",
+        "path": "tests/test_langchain_real_mode.py",
+        "line": 207
+      }
+    ],
+    "langgraph_dependency": true,
+    "tutorial_only": false,
+    "project_kind": "unknown",
+    "direction": "rag_knowledge",
+    "direct_dependency_count": 28,
     "direct_dependencies": [
       "agno",
       "crewai",
@@ -41,55 +57,39 @@
       "vegaml",
       "zensical"
     ],
-    "direct_dependency_count": 28,
-    "direction": "rag_knowledge",
     "external_apis_confirmed": [],
     "external_apis_unknown": [
       "LAYA_API_KEY",
       "TYPESAFE_API_KEY"
     ],
-    "langgraph_dependency": true,
-    "langgraph_evidence": [
-      {
-        "line": 100,
-        "path": "examples/langchain_quickstart.py",
-        "type": "import"
-      },
-      {
-        "line": 207,
-        "path": "tests/test_langchain_real_mode.py",
-        "type": "import"
-      }
-    ],
-    "langgraph_status": "confirmed",
+    "nodes_confirmed": 4,
     "node_names_confirmed": [
       "billing_agent",
       "technical_agent",
       "sales_agent",
       "human_agent"
     ],
-    "nodes_confirmed": 4,
     "nodes_dynamic_unknown": true,
-    "project_kind": "unknown",
+    "conditional_edges_confirmed": 0,
+    "state_fields_confirmed": 3,
     "state_field_names_confirmed": [
       "input",
       "response",
       "visited"
     ],
-    "state_fields_confirmed": 3,
-    "state_fields_unknown": true,
-    "subagent_names_confirmed": [],
+    "agent_factories_confirmed": 0,
     "subagents_confirmed": 0,
+    "subagent_names_confirmed": [],
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "tutorial_only": false
+    "state_fields_unknown": true
   },
   {
     "repo": "assafelovic/gpt-researcher",
     "url": "https://github.com/assafelovic/gpt-researcher",
     "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-    "github_stars": 31063,
-    "github_forks": 4300,
+    "github_stars": 31074,
+    "github_forks": 4302,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-11-28T18:34:39Z",
@@ -416,35 +416,14 @@
     "repo": "NVIDIA/SkillSpector",
     "url": "https://github.com/NVIDIA/SkillSpector",
     "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-    "github_stars": 28773,
-    "github_forks": 2598,
+    "github_stars": 28849,
+    "github_forks": 2611,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-04T10:21:36Z",
     "head_sha": "9af01233e8f77a83c230829787e243e56d5c24e7",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "src/skillspector/graph.py",
-        "line": 31
-      },
-      {
-        "type": "import",
-        "path": "tests/nodes/analyzers/test_shared_python_ast.py",
-        "line": 14
-      },
-      {
-        "type": "import",
-        "path": "tests/nodes/test_build_context.py",
-        "line": 36
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "agent_project",
-    "direction": "unknown",
-    "direct_dependency_count": 35,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 0,
     "direct_dependencies": [
       "boto3",
       "build",
@@ -482,24 +461,26 @@
       "typer",
       "yara-python"
     ],
+    "direct_dependency_count": 35,
+    "direction": "unknown",
     "external_apis_confirmed": [
       {
-        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "anthropic"
       },
       {
-        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "openai"
       }
     ],
     "external_apis_unknown": [
@@ -508,7 +489,25 @@
       "MINIMAX_API_KEY",
       "SKILLSPECTOR_COMPAT_API_KEY"
     ],
-    "nodes_confirmed": 6,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 31,
+        "path": "src/skillspector/graph.py",
+        "type": "import"
+      },
+      {
+        "line": 14,
+        "path": "tests/nodes/analyzers/test_shared_python_ast.py",
+        "type": "import"
+      },
+      {
+        "line": 36,
+        "path": "tests/nodes/test_build_context.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "resolve_input",
       "build_context",
@@ -517,27 +516,28 @@
       "finalize_inspection_ledger",
       "report"
     ],
+    "nodes_confirmed": 6,
     "nodes_dynamic_unknown": true,
-    "conditional_edges_confirmed": 0,
-    "state_fields_confirmed": 0,
+    "project_kind": "agent_project",
     "state_field_names_confirmed": [],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 0,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "confident-ai/deepeval",
     "url": "https://github.com/confident-ai/deepeval",
     "description": "The LLM Evaluation Framework",
-    "github_stars": 19896,
-    "github_forks": 2325,
+    "github_stars": 19908,
+    "github_forks": 2337,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-04T15:15:09Z",
-    "head_sha": "15cf4e75d104ee7db4e4084634e0f03c1bf6a665",
+    "last_push": "2026-12-04T21:34:49Z",
+    "head_sha": "65ccce3dfb35ac7ef7ebaed07cbd72c36dbd328a",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -895,45 +895,14 @@
     "repo": "Canner/WrenAI",
     "url": "https://github.com/Canner/WrenAI",
     "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
-    "github_stars": 18478,
+    "github_stars": 18477,
     "github_forks": 2136,
     "primary_language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-12-04T11:24:38Z",
     "head_sha": "990773944870949152d9c1ec2f6133c46c92a42b",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
-        "line": 61
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
-        "line": 62
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
-        "line": 63
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
-        "line": 17
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
-        "line": 18
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "agent_project",
-    "direction": "coding_agent",
-    "direct_dependency_count": 56,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 1,
     "direct_dependencies": [
       "boto3",
       "clickhouse-connect",
@@ -992,46 +961,77 @@
       "wren-core-py",
       "wrenai"
     ],
+    "direct_dependency_count": 56,
+    "direction": "coding_agent",
     "external_apis_confirmed": [
       {
-        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "openai"
       }
     ],
     "external_apis_unknown": [],
-    "nodes_confirmed": 3,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 61,
+        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
+        "type": "import"
+      },
+      {
+        "line": 62,
+        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
+        "type": "import"
+      },
+      {
+        "line": 63,
+        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
+        "type": "import"
+      },
+      {
+        "line": 17,
+        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
+        "type": "import"
+      },
+      {
+        "line": 18,
+        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "agent",
       "tools",
       "tools"
     ],
+    "nodes_confirmed": 3,
     "nodes_dynamic_unknown": false,
-    "conditional_edges_confirmed": 1,
-    "state_fields_confirmed": 1,
+    "project_kind": "agent_project",
     "state_field_names_confirmed": [
       "messages"
     ],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 1,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "Arize-ai/phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "description": "AI Observability & Evaluation",
-    "github_stars": 12539,
-    "github_forks": 1356,
+    "github_stars": 12550,
+    "github_forks": 1360,
     "primary_language": "Python",
     "license": "NOASSERTION",
-    "last_push": "2026-12-04T14:33:08Z",
-    "head_sha": "68a6c6bc249bf5ac4ea5ec0938088f53d31f434c",
+    "last_push": "2026-12-05T14:08:02Z",
+    "head_sha": "8c23050cc8655ede8a1eadc7f066403cebea3868",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1343,12 +1343,12 @@
     "repo": "langchain-ai/open-swe",
     "url": "https://github.com/langchain-ai/open-swe",
     "description": "An Open-Source Asynchronous Coding Agent",
-    "github_stars": 11281,
+    "github_stars": 11287,
     "github_forks": 1333,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-04T15:49:04Z",
-    "head_sha": "4f5400ccc0ace147c32416451f082e1f009cbf89",
+    "last_push": "2026-12-05T14:16:43Z",
+    "head_sha": "a9321c35f43254fcac05780bc3cd00e913c2aa98",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -2271,35 +2271,14 @@
     "repo": "GetBindu/Bindu",
     "url": "https://github.com/GetBindu/Bindu",
     "description": "Bindu: The identity, communication, and payments layer for AI agents.",
-    "github_stars": 9940,
+    "github_stars": 9938,
     "github_forks": 659,
     "primary_language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-12-04T11:30:04Z",
     "head_sha": "85b0226487f1e46a62d37b0ffa71fc7a4cc9c437",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "examples/cerina_bindu/cbt/workflow.py",
-        "line": 7
-      },
-      {
-        "type": "import",
-        "path": "examples/langgraph_blog_writing_agent/graph.py",
-        "line": 8
-      },
-      {
-        "type": "import",
-        "path": "examples/langgraph_blog_writing_agent/graph.py",
-        "line": 9
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "agent_project",
-    "direction": "multi_agent",
-    "direct_dependency_count": 55,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 6,
     "direct_dependencies": [
       "ag2",
       "agno",
@@ -2357,22 +2336,24 @@
       "web3",
       "x402"
     ],
+    "direct_dependency_count": 55,
+    "direction": "multi_agent",
     "external_apis_confirmed": [
       {
-        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "environment_variable"
-        ]
+        ],
+        "provider": "anthropic"
       },
       {
-        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "openai"
       }
     ],
     "external_apis_unknown": [
@@ -2385,7 +2366,25 @@
       "OPENROUTER_API_KEY",
       "SCRAPEGRAPH_API_KEY"
     ],
-    "nodes_confirmed": 9,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 7,
+        "path": "examples/cerina_bindu/cbt/workflow.py",
+        "type": "import"
+      },
+      {
+        "line": 8,
+        "path": "examples/langgraph_blog_writing_agent/graph.py",
+        "type": "import"
+      },
+      {
+        "line": 9,
+        "path": "examples/langgraph_blog_writing_agent/graph.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "init",
       "draft",
@@ -2397,32 +2396,33 @@
       "worker",
       "reducer"
     ],
+    "nodes_confirmed": 9,
     "nodes_dynamic_unknown": false,
-    "conditional_edges_confirmed": 6,
-    "state_fields_confirmed": 4,
+    "project_kind": "agent_project",
     "state_field_names_confirmed": [
       "final",
       "plan",
       "sections",
       "topic"
     ],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 4,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "xerrors/Yuxi",
     "url": "https://github.com/xerrors/Yuxi",
     "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
     "github_stars": 7791,
-    "github_forks": 1299,
+    "github_forks": 1303,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-04T14:34:17Z",
-    "head_sha": "ba9274544909073999e9ec9014926f0f37070f06",
+    "last_push": "2026-12-05T14:11:35Z",
+    "head_sha": "eaee97be12026a6f59eb00b6792862b3bcc83b1f",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -2487,11 +2487,6 @@
       },
       {
         "type": "import",
-        "path": "backend/test/integration/services/test_chat_network_timeouts.py",
-        "line": 10
-      },
-      {
-        "type": "import",
         "path": "backend/test/integration/services/test_checkpoint_concurrency.py",
         "line": 9
       },
@@ -2518,22 +2513,7 @@
       {
         "type": "import",
         "path": "backend/test/integration/services/test_mcp_oauth.py",
-        "line": 1576
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_mcp_oauth.py",
-        "line": 1646
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_mcp_oauth.py",
-        "line": 1797
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_plugin_checkpoint.py",
-        "line": 10
+        "line": 508
       },
       {
         "type": "import",
@@ -2544,26 +2524,6 @@
         "type": "import",
         "path": "backend/test/integration/services/test_session_stream_metrics.py",
         "line": 9
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_state_reader_interrupt_integration.py",
-        "line": 18
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_state_reader_interrupt_integration.py",
-        "line": 19
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_state_view_read_transaction.py",
-        "line": 12
-      },
-      {
-        "type": "import",
-        "path": "backend/test/integration/services/test_state_view_read_transaction.py",
-        "line": 13
       },
       {
         "type": "import",
@@ -2597,11 +2557,6 @@
       },
       {
         "type": "import",
-        "path": "backend/test/unit/agents/test_chatbot_tool_surface.py",
-        "line": 7
-      },
-      {
-        "type": "import",
         "path": "backend/test/unit/agents/test_checkpoint_cleanup.py",
         "line": 117
       },
@@ -2622,16 +2577,6 @@
       },
       {
         "type": "import",
-        "path": "backend/test/unit/agents/test_provider_reasoning.py",
-        "line": 8
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/agents/test_provider_reasoning.py",
-        "line": 9
-      },
-      {
-        "type": "import",
         "path": "backend/test/unit/agents/test_streaming_toolcall_fix.py",
         "line": 17
       },
@@ -2639,46 +2584,6 @@
         "type": "import",
         "path": "backend/test/unit/agents/test_streaming_toolcall_fix.py",
         "line": 18
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/agents/test_summary_graph_config.py",
-        "line": 192
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-        "line": 8
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-        "line": 9
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-        "line": 10
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-        "line": 11
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_cooperation_middleware.py",
-        "line": 11
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_cooperation_middleware.py",
-        "line": 12
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_cooperation_middleware.py",
-        "line": 13
       },
       {
         "type": "import",
@@ -2702,61 +2607,6 @@
       },
       {
         "type": "import",
-        "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-        "line": 26
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-        "line": 27
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-        "line": 178
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-        "line": 269
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/middlewares/test_tool_media_middleware.py",
-        "line": 20
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-        "line": 14
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-        "line": 243
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-        "line": 706
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-        "line": 707
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-        "line": 708
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-        "line": 709
-      },
-      {
-        "type": "import",
         "path": "backend/test/unit/services/test_checkpoint_state_reader.py",
         "line": 8
       },
@@ -2774,11 +2624,6 @@
         "type": "import",
         "path": "backend/test/unit/services/test_openai_event_adapter.py",
         "line": 12
-      },
-      {
-        "type": "import",
-        "path": "backend/test/unit/services/test_run_message_recorder.py",
-        "line": 9
       },
       {
         "type": "import",
@@ -3029,7 +2874,7 @@
       "NOTION_API_KEY",
       "YUXI_LOAD_API_KEY"
     ],
-    "nodes_confirmed": 21,
+    "nodes_confirmed": 14,
     "node_names_confirmed": [
       "done",
       "idle",
@@ -3038,24 +2883,17 @@
       "bump",
       "tool",
       "model",
-      "approval",
-      "done",
-      "approval",
-      "bump",
       "work",
       "finished",
       "waiting",
-      "model",
-      "tools",
-      "work",
       "approval",
       "sibling",
       "questions",
       "done"
     ],
-    "nodes_dynamic_unknown": true,
+    "nodes_dynamic_unknown": false,
     "conditional_edges_confirmed": 0,
-    "state_fields_confirmed": 13,
+    "state_fields_confirmed": 12,
     "state_field_names_confirmed": [
       "_summarization_event",
       "_summarization_session_id",
@@ -3065,7 +2903,6 @@
       "finished_steps",
       "internal_only",
       "messages",
-      "results",
       "todos",
       "token_usage",
       "value",
@@ -3082,8 +2919,8 @@
     "repo": "traceloop/openllmetry",
     "url": "https://github.com/traceloop/openllmetry",
     "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
-    "github_stars": 7564,
-    "github_forks": 1211,
+    "github_stars": 7568,
+    "github_forks": 1212,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-02T13:16:25Z",
@@ -3398,14 +3235,390 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
-    "github_stars": 7177,
-    "github_forks": 1440,
+    "github_stars": 7450,
+    "github_forks": 1502,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-11-30T15:59:15Z",
-    "head_sha": "6b15092d2e0b41f2ef5af79a16333582cc3fb353",
-    "agent_factories_confirmed": 0,
-    "conditional_edges_confirmed": 0,
+    "last_push": "2026-12-05T16:23:47Z",
+    "head_sha": "66edc065dc751b74f8c4228dbb7be61e0a640fa5",
+    "langgraph_status": "confirmed",
+    "langgraph_evidence": [
+      {
+        "type": "import",
+        "path": "packages/decepticon-sdk/tests/test_host_surface.py",
+        "line": 237
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/backends/factory.py",
+        "line": 122
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/backends/factory.py",
+        "line": 199
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/core/subagent_streaming.py",
+        "line": 82
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/core/subagent_streaming.py",
+        "line": 160
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/artifact_tools.py",
+        "line": 8
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/budget.py",
+        "line": 172
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/budget.py",
+        "line": 193
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/engagement.py",
+        "line": 38
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/engagement.py",
+        "line": 39
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/filesystem.py",
+        "line": 516
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/hitl.py",
+        "line": 74
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/kg_internal/tools.py",
+        "line": 27
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/notifications.py",
+        "line": 109
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/opplan.py",
+        "line": 73
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/opplan_dispatch.py",
+        "line": 20
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/prompt_injection_shield.py",
+        "line": 57
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/prompt_injection_shield.py",
+        "line": 246
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/run_controls.py",
+        "line": 55
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/run_controls.py",
+        "line": 130
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/search_runtime.py",
+        "line": 28
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/search_runtime.py",
+        "line": 29
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/search_runtime.py",
+        "line": 30
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/search_tools.py",
+        "line": 8
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/search_tools.py",
+        "line": 9
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/time_window.py",
+        "line": 60
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/time_window.py",
+        "line": 112
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/untrusted_output.py",
+        "line": 47
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/workflow.py",
+        "line": 12
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/middleware/workflow.py",
+        "line": 13
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/interaction/ask_user.py",
+        "line": 23
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/interaction/ask_user.py",
+        "line": 24
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/interaction/complete_planning.py",
+        "line": 12
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/opplan.py",
+        "line": 18
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/opplan.py",
+        "line": 19
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/opplan.py",
+        "line": 332
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/ops/tools.py",
+        "line": 31
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/decepticon/tools/reporting/tools.py",
+        "line": 19
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/backends/test_factory.py",
+        "line": 84
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/backends/test_factory.py",
+        "line": 170
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_budget_internals.py",
+        "line": 263
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_budget_internals.py",
+        "line": 282
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_budget_internals.py",
+        "line": 289
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_engagement.py",
+        "line": 13
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_engagement.py",
+        "line": 859
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_model_override.py",
+        "line": 24
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_model_override.py",
+        "line": 25
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_model_override.py",
+        "line": 26
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
+        "line": 14
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
+        "line": 15
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
+        "line": 85
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
+        "line": 247
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_step_budget_checkpoint.py",
+        "line": 10
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_step_budget_checkpoint.py",
+        "line": 11
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_time_window.py",
+        "line": 140
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_time_window.py",
+        "line": 141
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/middleware/test_untrusted_output.py",
+        "line": 224
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/reporting/test_finding_quality.py",
+        "line": 15
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/reporting/test_finding_quality.py",
+        "line": 16
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/reporting/test_finding_quality.py",
+        "line": 17
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/reporting/test_sarif_remote.py",
+        "line": 17
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/reporting/test_sarif_remote.py",
+        "line": 18
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/reporting/test_sarif_remote.py",
+        "line": 19
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/search_v2/test_registration.py",
+        "line": 9
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/search_v2/test_search_runtime.py",
+        "line": 13
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/search_v2/test_search_runtime.py",
+        "line": 14
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/workflows/test_objective_status_refusals.py",
+        "line": 14
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/workflows/test_opplan_gating.py",
+        "line": 8
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/workflows/test_opplan_mutation.py",
+        "line": 7
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/workflows/test_planning_workflow.py",
+        "line": 13
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/workflows/test_planning_workflow.py",
+        "line": 14
+      },
+      {
+        "type": "import",
+        "path": "packages/decepticon/tests/unit/workflows/test_workflow_checkpoint.py",
+        "line": 8
+      },
+      {
+        "type": "import",
+        "path": "tests/agent_parity/case.py",
+        "line": 27
+      },
+      {
+        "type": "import",
+        "path": "tests/agent_parity/case.py",
+        "line": 28
+      }
+    ],
+    "langgraph_dependency": true,
+    "tutorial_only": false,
+    "project_kind": "agent_project",
+    "direction": "browser_automation",
+    "direct_dependency_count": 43,
     "direct_dependencies": [
       "beautifulsoup4",
       "bs-autobot",
@@ -3436,6 +3649,7 @@
       "opentelemetry-api",
       "opentelemetry-exporter-otlp",
       "opentelemetry-sdk",
+      "publicsuffixlist",
       "pyasn1",
       "pydantic",
       "pydantic-settings",
@@ -3450,61 +3664,59 @@
       "uvicorn",
       "xxhash"
     ],
-    "direct_dependency_count": 42,
-    "direction": "browser_automation",
     "external_apis_confirmed": [
       {
+        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "anthropic"
+        ]
       },
       {
+        "provider": "exa",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "environment_variable"
-        ],
-        "provider": "exa"
+        ]
       },
       {
+        "provider": "fireworks",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "environment_variable"
-        ],
-        "provider": "fireworks"
+        ]
       },
       {
+        "provider": "google_genai",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "environment_variable"
-        ],
-        "provider": "google_genai"
+        ]
       },
       {
+        "provider": "groq",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "environment_variable"
-        ],
-        "provider": "groq"
+        ]
       },
       {
+        "provider": "mistral",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "environment_variable"
-        ],
-        "provider": "mistral"
+        ]
       },
       {
+        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "openai"
+        ]
       }
     ],
     "external_apis_unknown": [
@@ -3541,6 +3753,7 @@
       "OLLAMA_CLOUD_API_KEY",
       "OPENAI_COMPAT_GATEWAY_API_KEY",
       "OPENCODE_API_KEY",
+      "OPENCODE_GO_API_KEY",
       "OPENROUTER_API_KEY",
       "PERPLEXITY_ACCESS_TOKEN",
       "PERPLEXITY_API_KEY",
@@ -3564,380 +3777,7 @@
       "ZENMUX_API_KEY",
       "ZOOMEYE_API_KEY"
     ],
-    "langgraph_dependency": true,
-    "langgraph_evidence": [
-      {
-        "line": 237,
-        "path": "packages/decepticon-sdk/tests/test_host_surface.py",
-        "type": "import"
-      },
-      {
-        "line": 122,
-        "path": "packages/decepticon/decepticon/backends/factory.py",
-        "type": "import"
-      },
-      {
-        "line": 199,
-        "path": "packages/decepticon/decepticon/backends/factory.py",
-        "type": "import"
-      },
-      {
-        "line": 82,
-        "path": "packages/decepticon/decepticon/core/subagent_streaming.py",
-        "type": "import"
-      },
-      {
-        "line": 160,
-        "path": "packages/decepticon/decepticon/core/subagent_streaming.py",
-        "type": "import"
-      },
-      {
-        "line": 8,
-        "path": "packages/decepticon/decepticon/middleware/artifact_tools.py",
-        "type": "import"
-      },
-      {
-        "line": 172,
-        "path": "packages/decepticon/decepticon/middleware/budget.py",
-        "type": "import"
-      },
-      {
-        "line": 193,
-        "path": "packages/decepticon/decepticon/middleware/budget.py",
-        "type": "import"
-      },
-      {
-        "line": 38,
-        "path": "packages/decepticon/decepticon/middleware/engagement.py",
-        "type": "import"
-      },
-      {
-        "line": 39,
-        "path": "packages/decepticon/decepticon/middleware/engagement.py",
-        "type": "import"
-      },
-      {
-        "line": 516,
-        "path": "packages/decepticon/decepticon/middleware/filesystem.py",
-        "type": "import"
-      },
-      {
-        "line": 74,
-        "path": "packages/decepticon/decepticon/middleware/hitl.py",
-        "type": "import"
-      },
-      {
-        "line": 27,
-        "path": "packages/decepticon/decepticon/middleware/kg_internal/tools.py",
-        "type": "import"
-      },
-      {
-        "line": 109,
-        "path": "packages/decepticon/decepticon/middleware/notifications.py",
-        "type": "import"
-      },
-      {
-        "line": 73,
-        "path": "packages/decepticon/decepticon/middleware/opplan.py",
-        "type": "import"
-      },
-      {
-        "line": 20,
-        "path": "packages/decepticon/decepticon/middleware/opplan_dispatch.py",
-        "type": "import"
-      },
-      {
-        "line": 57,
-        "path": "packages/decepticon/decepticon/middleware/prompt_injection_shield.py",
-        "type": "import"
-      },
-      {
-        "line": 246,
-        "path": "packages/decepticon/decepticon/middleware/prompt_injection_shield.py",
-        "type": "import"
-      },
-      {
-        "line": 55,
-        "path": "packages/decepticon/decepticon/middleware/run_controls.py",
-        "type": "import"
-      },
-      {
-        "line": 130,
-        "path": "packages/decepticon/decepticon/middleware/run_controls.py",
-        "type": "import"
-      },
-      {
-        "line": 28,
-        "path": "packages/decepticon/decepticon/middleware/search_runtime.py",
-        "type": "import"
-      },
-      {
-        "line": 29,
-        "path": "packages/decepticon/decepticon/middleware/search_runtime.py",
-        "type": "import"
-      },
-      {
-        "line": 30,
-        "path": "packages/decepticon/decepticon/middleware/search_runtime.py",
-        "type": "import"
-      },
-      {
-        "line": 8,
-        "path": "packages/decepticon/decepticon/middleware/search_tools.py",
-        "type": "import"
-      },
-      {
-        "line": 9,
-        "path": "packages/decepticon/decepticon/middleware/search_tools.py",
-        "type": "import"
-      },
-      {
-        "line": 60,
-        "path": "packages/decepticon/decepticon/middleware/time_window.py",
-        "type": "import"
-      },
-      {
-        "line": 112,
-        "path": "packages/decepticon/decepticon/middleware/time_window.py",
-        "type": "import"
-      },
-      {
-        "line": 47,
-        "path": "packages/decepticon/decepticon/middleware/untrusted_output.py",
-        "type": "import"
-      },
-      {
-        "line": 12,
-        "path": "packages/decepticon/decepticon/middleware/workflow.py",
-        "type": "import"
-      },
-      {
-        "line": 13,
-        "path": "packages/decepticon/decepticon/middleware/workflow.py",
-        "type": "import"
-      },
-      {
-        "line": 23,
-        "path": "packages/decepticon/decepticon/tools/interaction/ask_user.py",
-        "type": "import"
-      },
-      {
-        "line": 24,
-        "path": "packages/decepticon/decepticon/tools/interaction/ask_user.py",
-        "type": "import"
-      },
-      {
-        "line": 12,
-        "path": "packages/decepticon/decepticon/tools/interaction/complete_planning.py",
-        "type": "import"
-      },
-      {
-        "line": 18,
-        "path": "packages/decepticon/decepticon/tools/opplan.py",
-        "type": "import"
-      },
-      {
-        "line": 19,
-        "path": "packages/decepticon/decepticon/tools/opplan.py",
-        "type": "import"
-      },
-      {
-        "line": 332,
-        "path": "packages/decepticon/decepticon/tools/opplan.py",
-        "type": "import"
-      },
-      {
-        "line": 31,
-        "path": "packages/decepticon/decepticon/tools/ops/tools.py",
-        "type": "import"
-      },
-      {
-        "line": 19,
-        "path": "packages/decepticon/decepticon/tools/reporting/tools.py",
-        "type": "import"
-      },
-      {
-        "line": 84,
-        "path": "packages/decepticon/tests/unit/backends/test_factory.py",
-        "type": "import"
-      },
-      {
-        "line": 170,
-        "path": "packages/decepticon/tests/unit/backends/test_factory.py",
-        "type": "import"
-      },
-      {
-        "line": 263,
-        "path": "packages/decepticon/tests/unit/middleware/test_budget_internals.py",
-        "type": "import"
-      },
-      {
-        "line": 282,
-        "path": "packages/decepticon/tests/unit/middleware/test_budget_internals.py",
-        "type": "import"
-      },
-      {
-        "line": 289,
-        "path": "packages/decepticon/tests/unit/middleware/test_budget_internals.py",
-        "type": "import"
-      },
-      {
-        "line": 13,
-        "path": "packages/decepticon/tests/unit/middleware/test_engagement.py",
-        "type": "import"
-      },
-      {
-        "line": 859,
-        "path": "packages/decepticon/tests/unit/middleware/test_engagement.py",
-        "type": "import"
-      },
-      {
-        "line": 24,
-        "path": "packages/decepticon/tests/unit/middleware/test_model_override.py",
-        "type": "import"
-      },
-      {
-        "line": 25,
-        "path": "packages/decepticon/tests/unit/middleware/test_model_override.py",
-        "type": "import"
-      },
-      {
-        "line": 26,
-        "path": "packages/decepticon/tests/unit/middleware/test_model_override.py",
-        "type": "import"
-      },
-      {
-        "line": 14,
-        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
-        "type": "import"
-      },
-      {
-        "line": 15,
-        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
-        "type": "import"
-      },
-      {
-        "line": 85,
-        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
-        "type": "import"
-      },
-      {
-        "line": 247,
-        "path": "packages/decepticon/tests/unit/middleware/test_run_controls.py",
-        "type": "import"
-      },
-      {
-        "line": 10,
-        "path": "packages/decepticon/tests/unit/middleware/test_step_budget_checkpoint.py",
-        "type": "import"
-      },
-      {
-        "line": 11,
-        "path": "packages/decepticon/tests/unit/middleware/test_step_budget_checkpoint.py",
-        "type": "import"
-      },
-      {
-        "line": 140,
-        "path": "packages/decepticon/tests/unit/middleware/test_time_window.py",
-        "type": "import"
-      },
-      {
-        "line": 141,
-        "path": "packages/decepticon/tests/unit/middleware/test_time_window.py",
-        "type": "import"
-      },
-      {
-        "line": 224,
-        "path": "packages/decepticon/tests/unit/middleware/test_untrusted_output.py",
-        "type": "import"
-      },
-      {
-        "line": 15,
-        "path": "packages/decepticon/tests/unit/reporting/test_finding_quality.py",
-        "type": "import"
-      },
-      {
-        "line": 16,
-        "path": "packages/decepticon/tests/unit/reporting/test_finding_quality.py",
-        "type": "import"
-      },
-      {
-        "line": 17,
-        "path": "packages/decepticon/tests/unit/reporting/test_finding_quality.py",
-        "type": "import"
-      },
-      {
-        "line": 17,
-        "path": "packages/decepticon/tests/unit/reporting/test_sarif_remote.py",
-        "type": "import"
-      },
-      {
-        "line": 18,
-        "path": "packages/decepticon/tests/unit/reporting/test_sarif_remote.py",
-        "type": "import"
-      },
-      {
-        "line": 19,
-        "path": "packages/decepticon/tests/unit/reporting/test_sarif_remote.py",
-        "type": "import"
-      },
-      {
-        "line": 9,
-        "path": "packages/decepticon/tests/unit/search_v2/test_registration.py",
-        "type": "import"
-      },
-      {
-        "line": 13,
-        "path": "packages/decepticon/tests/unit/search_v2/test_search_runtime.py",
-        "type": "import"
-      },
-      {
-        "line": 14,
-        "path": "packages/decepticon/tests/unit/search_v2/test_search_runtime.py",
-        "type": "import"
-      },
-      {
-        "line": 14,
-        "path": "packages/decepticon/tests/unit/workflows/test_objective_status_refusals.py",
-        "type": "import"
-      },
-      {
-        "line": 8,
-        "path": "packages/decepticon/tests/unit/workflows/test_opplan_gating.py",
-        "type": "import"
-      },
-      {
-        "line": 7,
-        "path": "packages/decepticon/tests/unit/workflows/test_opplan_mutation.py",
-        "type": "import"
-      },
-      {
-        "line": 13,
-        "path": "packages/decepticon/tests/unit/workflows/test_planning_workflow.py",
-        "type": "import"
-      },
-      {
-        "line": 14,
-        "path": "packages/decepticon/tests/unit/workflows/test_planning_workflow.py",
-        "type": "import"
-      },
-      {
-        "line": 8,
-        "path": "packages/decepticon/tests/unit/workflows/test_workflow_checkpoint.py",
-        "type": "import"
-      },
-      {
-        "line": 27,
-        "path": "tests/agent_parity/case.py",
-        "type": "import"
-      },
-      {
-        "line": 28,
-        "path": "tests/agent_parity/case.py",
-        "type": "import"
-      }
-    ],
-    "langgraph_status": "confirmed",
+    "nodes_confirmed": 15,
     "node_names_confirmed": [
       "hydrate",
       "n",
@@ -3955,9 +3795,9 @@
       "tools",
       "tools"
     ],
-    "nodes_confirmed": 15,
     "nodes_dynamic_unknown": true,
-    "project_kind": "agent_project",
+    "conditional_edges_confirmed": 0,
+    "state_fields_confirmed": 8,
     "state_field_names_confirmed": [
       "authorization_confirmed",
       "engagement_name",
@@ -3968,102 +3808,25 @@
       "target_value",
       "workspace_path"
     ],
-    "state_fields_confirmed": 8,
-    "state_fields_unknown": true,
-    "subagent_names_confirmed": [],
+    "agent_factories_confirmed": 0,
     "subagents_confirmed": 0,
+    "subagent_names_confirmed": [],
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "tutorial_only": false
+    "state_fields_unknown": true
   },
   {
     "repo": "microsoft/agent-governance-toolkit",
     "url": "https://github.com/microsoft/agent-governance-toolkit",
     "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-    "github_stars": 6637,
-    "github_forks": 1133,
+    "github_stars": 6643,
+    "github_forks": 1137,
     "primary_language": "Python",
     "license": "MIT",
     "last_push": "2026-12-04T06:14:33Z",
     "head_sha": "3483c7f18b4dba867557657dd2198da5bfda048b",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "agent-governance-python/agent-mesh/src/agentmesh/integrations/__init__.py",
-        "line": 15
-      },
-      {
-        "type": "import",
-        "path": "agent-governance-python/agent-os/src/agent_os/integrations/langgraph_adapter.py",
-        "line": 31
-      },
-      {
-        "type": "import",
-        "path": "agent-governance-python/agent-os/src/agent_os/integrations/langgraph_adapter.py",
-        "line": 32
-      },
-      {
-        "type": "import",
-        "path": "agent-governance-python/agt-policies/tests/scenarios/test_langchain_adapter_scenarios.py",
-        "line": 270
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 207
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 218
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 246
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 276
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 304
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 339
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 361
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 399
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 418
-      },
-      {
-        "type": "import",
-        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
-        "line": 444
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "agent_project",
-    "direction": "multi_agent",
-    "direct_dependency_count": 160,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 1,
     "direct_dependencies": [
       "agent-control-specification",
       "agent-discovery",
@@ -4226,45 +3989,47 @@
       "websockets",
       "zenpy"
     ],
+    "direct_dependency_count": 160,
+    "direction": "multi_agent",
     "external_apis_confirmed": [
       {
-        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "anthropic"
       },
       {
-        "provider": "google_genai",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "import"
-        ]
+        ],
+        "provider": "google_genai"
       },
       {
-        "provider": "mistral",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "import"
-        ]
+        ],
+        "provider": "mistral"
       },
       {
-        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "openai"
       },
       {
-        "provider": "pinecone",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency"
-        ]
+        ],
+        "provider": "pinecone"
       }
     ],
     "external_apis_unknown": [
@@ -4272,7 +4037,80 @@
       "AZURE_OPENAI_API_KEY",
       "CITADEL_API_KEY"
     ],
-    "nodes_confirmed": 10,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 15,
+        "path": "agent-governance-python/agent-mesh/src/agentmesh/integrations/__init__.py",
+        "type": "import"
+      },
+      {
+        "line": 31,
+        "path": "agent-governance-python/agent-os/src/agent_os/integrations/langgraph_adapter.py",
+        "type": "import"
+      },
+      {
+        "line": 32,
+        "path": "agent-governance-python/agent-os/src/agent_os/integrations/langgraph_adapter.py",
+        "type": "import"
+      },
+      {
+        "line": 270,
+        "path": "agent-governance-python/agt-policies/tests/scenarios/test_langchain_adapter_scenarios.py",
+        "type": "import"
+      },
+      {
+        "line": 207,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 218,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 246,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 276,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 304,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 339,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 361,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 399,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 418,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      },
+      {
+        "line": 444,
+        "path": "policy-engine/sdk/python/tests/test_real_packages.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "node",
       "node",
@@ -4285,27 +4123,28 @@
       "tools",
       "model"
     ],
+    "nodes_confirmed": 10,
     "nodes_dynamic_unknown": true,
-    "conditional_edges_confirmed": 1,
-    "state_fields_confirmed": 0,
+    "project_kind": "agent_project",
     "state_field_names_confirmed": [],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 0,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "langchain-ai/chat-langchain",
     "url": "https://github.com/langchain-ai/chat-langchain",
     "description": null,
-    "github_stars": 6480,
+    "github_stars": 6479,
     "github_forks": 1493,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-04T13:13:03Z",
-    "head_sha": "7a831f094dddee060aaa373cb033a0d14ee89597",
+    "last_push": "2026-12-04T17:46:59Z",
+    "head_sha": "68d4f45e6bc82fbf6f4174ffbdd5ca366b602ea2",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -4500,8 +4339,8 @@
     "repo": "awarexone/Agentic-Bug-Hunter",
     "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
     "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
-    "github_stars": 6169,
-    "github_forks": 1130,
+    "github_stars": 6177,
+    "github_forks": 1127,
     "primary_language": "Python",
     "license": "MIT",
     "last_push": "2026-11-29T11:23:36Z",
@@ -4622,7 +4461,7 @@
     "repo": "rllm-org/rllm",
     "url": "https://github.com/rllm-org/rllm",
     "description": "Democratizing Reinforcement Learning for LLMs",
-    "github_stars": 5936,
+    "github_stars": 5935,
     "github_forks": 649,
     "primary_language": "Python",
     "license": "Apache-2.0",

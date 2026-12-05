@@ -1749,8 +1749,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "68a6c6bc249bf5ac4ea5ec0938088f53d31f434c",
-    "pushed_at": "2026-12-04T14:33:08Z"
+    "head_sha": "8c23050cc8655ede8a1eadc7f066403cebea3868",
+    "pushed_at": "2026-12-05T14:08:02Z"
   },
   "Arvo-AI/aurora": {
     "analysis": {
@@ -2151,7 +2151,7 @@
   },
   "BerriAI/litellm": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T15:56:28Z",
+    "pushed_at": "2026-12-05T16:26:29Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Bessouat40/RAGLight": {
@@ -2301,6 +2301,7 @@
         "opentelemetry-api",
         "opentelemetry-exporter-otlp",
         "opentelemetry-sdk",
+        "publicsuffixlist",
         "pyasn1",
         "pydantic",
         "pydantic-settings",
@@ -2315,7 +2316,7 @@
         "uvicorn",
         "xxhash"
       ],
-      "direct_dependency_count": 42,
+      "direct_dependency_count": 43,
       "direction": "browser_automation",
       "external_apis_confirmed": [
         {
@@ -2406,6 +2407,7 @@
         "OLLAMA_CLOUD_API_KEY",
         "OPENAI_COMPAT_GATEWAY_API_KEY",
         "OPENCODE_API_KEY",
+        "OPENCODE_GO_API_KEY",
         "OPENROUTER_API_KEY",
         "PERPLEXITY_ACCESS_TOKEN",
         "PERPLEXITY_API_KEY",
@@ -2842,8 +2844,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "6b15092d2e0b41f2ef5af79a16333582cc3fb353",
-    "pushed_at": "2026-11-30T15:59:15Z"
+    "head_sha": "66edc065dc751b74f8c4228dbb7be61e0a640fa5",
+    "pushed_at": "2026-12-05T16:23:47Z"
   },
   "BjornMelin/docmind-ai-llm": {
     "analysis": {
@@ -10821,7 +10823,7 @@
   },
   "LearningCircuit/local-deep-research": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T10:53:23Z",
+    "pushed_at": "2026-12-05T15:11:36Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "LegalQuants/lq-ai": {
@@ -14582,7 +14584,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "a105ae3e720666d8b75907ce2e77576344829718",
-    "pushed_at": "2026-12-02T19:30:26Z"
+    "pushed_at": "2026-12-05T16:22:20Z"
   },
   "NapthaAI/automcp": {
     "analysis": {
@@ -15586,7 +15588,7 @@
   },
   "OpenPipe/ART": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-03T17:00:59Z",
+    "pushed_at": "2026-12-04T23:35:39Z",
     "scan_error": "GitHub rate limit requires a wait longer than 60 seconds"
   },
   "Pan-Chera/Multi-Agent-CAD": {
@@ -17044,7 +17046,7 @@
   },
   "Shubhamsaboo/awesome-llm-apps": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T07:23:31Z",
+    "pushed_at": "2026-12-05T06:13:02Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "SponsioLabs/Sponsio": {
@@ -21235,8 +21237,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "eaaf4aab9661e137ab9a08f429ec8c45f92ef2ba",
-    "pushed_at": "2026-12-04T08:33:11Z"
+    "head_sha": "93044396e3f44a6350265e66ff5cc415a9418cfa",
+    "pushed_at": "2026-12-05T08:31:47Z"
   },
   "ai-christianson/RA.Aid": {
     "analysis": {
@@ -22927,7 +22929,7 @@
   },
   "anbeime/skill": {
     "analyzer_version": 1,
-    "pushed_at": "2026-11-30T02:13:50Z",
+    "pushed_at": "2026-12-05T02:12:19Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "aneasystone/github-trending": {
@@ -26861,7 +26863,7 @@
   },
   "bytedance/deer-flow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T14:39:43Z",
+    "pushed_at": "2026-12-05T14:19:28Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "cft0808/edict": {
@@ -27973,8 +27975,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "15cf4e75d104ee7db4e4084634e0f03c1bf6a665",
-    "pushed_at": "2026-12-04T15:15:09Z"
+    "head_sha": "65ccce3dfb35ac7ef7ebaed07cbd72c36dbd328a",
+    "pushed_at": "2026-12-04T21:34:49Z"
   },
   "csml-rpi/Foam-Agent": {
     "analysis": {
@@ -32086,7 +32088,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2",
-    "pushed_at": "2026-12-04T04:44:18Z"
+    "pushed_at": "2026-12-04T21:54:34Z"
   },
   "getzep/zep": {
     "analyzer_version": 1,
@@ -33842,7 +33844,7 @@
   },
   "hindsightai/hindsight": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T12:50:16Z",
+    "pushed_at": "2026-12-04T23:26:24Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "hinthornw/trustcall": {
@@ -40314,12 +40316,12 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "7a831f094dddee060aaa373cb033a0d14ee89597",
-    "pushed_at": "2026-12-04T13:13:03Z"
+    "head_sha": "68d4f45e6bc82fbf6f4174ffbdd5ca366b602ea2",
+    "pushed_at": "2026-12-04T17:46:59Z"
   },
   "langchain-ai/deepagents": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T16:00:05Z",
+    "pushed_at": "2026-12-05T09:08:45Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "langchain-ai/langchain": {
@@ -41028,6 +41030,11 @@
           "type": "import"
         },
         {
+          "line": 9,
+          "path": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
+          "type": "import"
+        },
+        {
           "line": 10,
           "path": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
           "type": "import"
@@ -41044,11 +41051,6 @@
         },
         {
           "line": 13,
-          "path": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
           "path": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
           "type": "import"
         },
@@ -41263,7 +41265,7 @@
           "type": "import"
         },
         {
-          "line": 23,
+          "line": 21,
           "path": "libs/langchain_v1/tests/unit_tests/agents/test_subagent_transformer.py",
           "type": "import"
         },
@@ -41368,8 +41370,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "392c1c847ccb7692653cc605d025059aacbe93b1",
-    "pushed_at": "2026-12-04T14:52:25Z"
+    "head_sha": "92755211c7b991226b0ff42dfdfffce1b5c7968f",
+    "pushed_at": "2026-12-05T08:35:12Z"
   },
   "langchain-ai/langchain-aws": {
     "analysis": {
@@ -49720,8 +49722,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "7ad8cdad86f12631f6531fddbd4091eca8b0f3c1",
-    "pushed_at": "2026-12-04T15:43:46Z"
+    "head_sha": "1947e3b58703d9a1f62db6a29af3376c44ad0c25",
+    "pushed_at": "2026-12-04T22:46:06Z"
   },
   "langchain-ai/langgraph-bigtool": {
     "analysis": {
@@ -51355,8 +51357,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "4f5400ccc0ace147c32416451f082e1f009cbf89",
-    "pushed_at": "2026-12-04T15:49:04Z"
+    "head_sha": "a9321c35f43254fcac05780bc3cd00e913c2aa98",
+    "pushed_at": "2026-12-05T14:16:43Z"
   },
   "langchain-ai/openevals": {
     "analysis": {
@@ -56805,7 +56807,7 @@
   },
   "mlflow/mlflow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T15:58:22Z",
+    "pushed_at": "2026-12-05T14:19:11Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "modelscope/easydistill": {
@@ -72895,8 +72897,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
-    "pushed_at": "2026-11-28T23:04:26Z"
+    "head_sha": "d8ae00239bc10950b352d7dd77854da96cf65c38",
+    "pushed_at": "2026-12-05T16:21:24Z"
   },
   "vndee/llm-sandbox": {
     "analysis": {
@@ -72941,7 +72943,7 @@
   },
   "volcengine/OpenViking": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-04T15:43:23Z",
+    "pushed_at": "2026-12-05T16:18:48Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "vstorm-co/full-stack-ai-agent-template": {
@@ -74142,7 +74144,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "c285428fce3da53b9a3b0c5ef3594310046a2b52",
-    "pushed_at": "2026-12-04T01:24:35Z"
+    "pushed_at": "2026-12-05T01:02:25Z"
   },
   "wjayesh/mahilo": {
     "analysis": {
@@ -74681,11 +74683,6 @@
           "type": "import"
         },
         {
-          "line": 10,
-          "path": "backend/test/integration/services/test_chat_network_timeouts.py",
-          "type": "import"
-        },
-        {
           "line": 9,
           "path": "backend/test/integration/services/test_checkpoint_concurrency.py",
           "type": "import"
@@ -74711,23 +74708,8 @@
           "type": "import"
         },
         {
-          "line": 1576,
+          "line": 508,
           "path": "backend/test/integration/services/test_mcp_oauth.py",
-          "type": "import"
-        },
-        {
-          "line": 1646,
-          "path": "backend/test/integration/services/test_mcp_oauth.py",
-          "type": "import"
-        },
-        {
-          "line": 1797,
-          "path": "backend/test/integration/services/test_mcp_oauth.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "backend/test/integration/services/test_plugin_checkpoint.py",
           "type": "import"
         },
         {
@@ -74738,26 +74720,6 @@
         {
           "line": 9,
           "path": "backend/test/integration/services/test_session_stream_metrics.py",
-          "type": "import"
-        },
-        {
-          "line": 18,
-          "path": "backend/test/integration/services/test_state_reader_interrupt_integration.py",
-          "type": "import"
-        },
-        {
-          "line": 19,
-          "path": "backend/test/integration/services/test_state_reader_interrupt_integration.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "backend/test/integration/services/test_state_view_read_transaction.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "backend/test/integration/services/test_state_view_read_transaction.py",
           "type": "import"
         },
         {
@@ -74791,11 +74753,6 @@
           "type": "import"
         },
         {
-          "line": 7,
-          "path": "backend/test/unit/agents/test_chatbot_tool_surface.py",
-          "type": "import"
-        },
-        {
           "line": 117,
           "path": "backend/test/unit/agents/test_checkpoint_cleanup.py",
           "type": "import"
@@ -74816,16 +74773,6 @@
           "type": "import"
         },
         {
-          "line": 8,
-          "path": "backend/test/unit/agents/test_provider_reasoning.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "backend/test/unit/agents/test_provider_reasoning.py",
-          "type": "import"
-        },
-        {
           "line": 17,
           "path": "backend/test/unit/agents/test_streaming_toolcall_fix.py",
           "type": "import"
@@ -74833,46 +74780,6 @@
         {
           "line": 18,
           "path": "backend/test/unit/agents/test_streaming_toolcall_fix.py",
-          "type": "import"
-        },
-        {
-          "line": 192,
-          "path": "backend/test/unit/agents/test_summary_graph_config.py",
-          "type": "import"
-        },
-        {
-          "line": 8,
-          "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-          "type": "import"
-        },
-        {
-          "line": 10,
-          "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "backend/test/unit/agents/toolkits/buildin/test_ask_user_question.py",
-          "type": "import"
-        },
-        {
-          "line": 11,
-          "path": "backend/test/unit/middlewares/test_cooperation_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 12,
-          "path": "backend/test/unit/middlewares/test_cooperation_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 13,
-          "path": "backend/test/unit/middlewares/test_cooperation_middleware.py",
           "type": "import"
         },
         {
@@ -74896,61 +74803,6 @@
           "type": "import"
         },
         {
-          "line": 26,
-          "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-          "type": "import"
-        },
-        {
-          "line": 27,
-          "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-          "type": "import"
-        },
-        {
-          "line": 178,
-          "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-          "type": "import"
-        },
-        {
-          "line": 269,
-          "path": "backend/test/unit/middlewares/test_tool_error_guard.py",
-          "type": "import"
-        },
-        {
-          "line": 20,
-          "path": "backend/test/unit/middlewares/test_tool_media_middleware.py",
-          "type": "import"
-        },
-        {
-          "line": 14,
-          "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-          "type": "import"
-        },
-        {
-          "line": 243,
-          "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-          "type": "import"
-        },
-        {
-          "line": 706,
-          "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-          "type": "import"
-        },
-        {
-          "line": 707,
-          "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-          "type": "import"
-        },
-        {
-          "line": 708,
-          "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-          "type": "import"
-        },
-        {
-          "line": 709,
-          "path": "backend/test/unit/services/test_chat_service_langfuse_stream.py",
-          "type": "import"
-        },
-        {
           "line": 8,
           "path": "backend/test/unit/services/test_checkpoint_state_reader.py",
           "type": "import"
@@ -74968,11 +74820,6 @@
         {
           "line": 12,
           "path": "backend/test/unit/services/test_openai_event_adapter.py",
-          "type": "import"
-        },
-        {
-          "line": 9,
-          "path": "backend/test/unit/services/test_run_message_recorder.py",
           "type": "import"
         },
         {
@@ -75140,23 +74987,16 @@
         "bump",
         "tool",
         "model",
-        "approval",
-        "done",
-        "approval",
-        "bump",
         "work",
         "finished",
         "waiting",
-        "model",
-        "tools",
-        "work",
         "approval",
         "sibling",
         "questions",
         "done"
       ],
-      "nodes_confirmed": 21,
-      "nodes_dynamic_unknown": true,
+      "nodes_confirmed": 14,
+      "nodes_dynamic_unknown": false,
       "project_kind": "agent_project",
       "state_field_names_confirmed": [
         "_summarization_event",
@@ -75167,13 +75007,12 @@
         "finished_steps",
         "internal_only",
         "messages",
-        "results",
         "todos",
         "token_usage",
         "value",
         "warnings"
       ],
-      "state_fields_confirmed": 13,
+      "state_fields_confirmed": 12,
       "state_fields_unknown": true,
       "subagent_names_confirmed": [],
       "subagents_confirmed": 0,
@@ -75182,8 +75021,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "ba9274544909073999e9ec9014926f0f37070f06",
-    "pushed_at": "2026-12-04T14:34:17Z"
+    "head_sha": "eaee97be12026a6f59eb00b6792862b3bcc83b1f",
+    "pushed_at": "2026-12-05T14:11:35Z"
   },
   "xiongQvQ/AI_Find_Customer": {
     "analysis": {

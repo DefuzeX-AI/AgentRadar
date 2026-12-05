@@ -519,6 +519,12 @@
     ]
   },
   {
+    "signal": "OPENCODE_GO_API_KEY",
+    "repositories": [
+      "BitterSecurity/Decepticon"
+    ]
+  },
+  {
     "signal": "OPENROUTER_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon",
