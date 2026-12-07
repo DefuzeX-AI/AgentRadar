@@ -6,6 +6,12 @@
     ]
   },
   {
+    "signal": "ADANOS_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
     "signal": "AIMLAPI_API_KEY",
     "repositories": [
       "assafelovic/gpt-researcher"
@@ -15,6 +21,12 @@
     "signal": "AI_GATEWAY_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon"
+    ]
+  },
+  {
+    "signal": "ALPHA_VANTAGE_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -32,6 +44,7 @@
   {
     "signal": "ATLASCLOUD_API_KEY",
     "repositories": [
+      "OpenByteInc/QuantDinger",
       "assafelovic/gpt-researcher"
     ]
   },
@@ -65,9 +78,21 @@
     ]
   },
   {
+    "signal": "BEA_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
     "signal": "BING_API_KEY",
     "repositories": [
       "assafelovic/gpt-researcher"
+    ]
+  },
+  {
+    "signal": "BLS_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -86,6 +111,12 @@
     "signal": "BRAVE_API_KEY",
     "repositories": [
       "assafelovic/gpt-researcher"
+    ]
+  },
+  {
+    "signal": "BSCSCAN_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -126,12 +157,6 @@
     ]
   },
   {
-    "signal": "CLAW_EVAL_JUDGE_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "CLOUDFLARE_AI_GATEWAY_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon"
@@ -142,6 +167,12 @@
     "repositories": [
       "BitterSecurity/Decepticon",
       "traceloop/openllmetry"
+    ]
+  },
+  {
+    "signal": "COINGLASS_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -160,6 +191,18 @@
     "signal": "CRW_API_KEY",
     "repositories": [
       "assafelovic/gpt-researcher"
+    ]
+  },
+  {
+    "signal": "CRYPTOQUANT_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "CUSTOM_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -209,15 +252,10 @@
     "signal": "DEEPSEEK_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon",
+      "OpenByteInc/QuantDinger",
       "assafelovic/gpt-researcher",
       "awarexone/Agentic-Bug-Hunter",
       "confident-ai/deepeval"
-    ]
-  },
-  {
-    "signal": "E2B_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
     ]
   },
   {
@@ -227,10 +265,33 @@
     ]
   },
   {
+    "signal": "ETHERSCAN_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "EXCHANGE_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "EXCHANGE_SECRET_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "FINNHUB_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
     "signal": "FIRECRAWL_API_KEY",
     "repositories": [
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -243,6 +304,12 @@
     "signal": "FORGE_API_KEY",
     "repositories": [
       "assafelovic/gpt-researcher"
+    ]
+  },
+  {
+    "signal": "FRED_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -282,12 +349,6 @@
     ]
   },
   {
-    "signal": "GOOGLE_SEARCH_SECRET_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "GROK_ACCESS_TOKEN",
     "repositories": [
       "BitterSecurity/Decepticon"
@@ -296,6 +357,7 @@
   {
     "signal": "GROK_API_KEY",
     "repositories": [
+      "OpenByteInc/QuantDinger",
       "confident-ai/deepeval"
     ]
   },
@@ -321,6 +383,18 @@
     "signal": "IAM_API_KEY",
     "repositories": [
       "traceloop/openllmetry"
+    ]
+  },
+  {
+    "signal": "INTERNAL_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "JEV_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -374,6 +448,7 @@
   {
     "signal": "LITELLM_API_KEY",
     "repositories": [
+      "OpenByteInc/QuantDinger",
       "awarexone/Agentic-Bug-Hunter",
       "confident-ai/deepeval"
     ]
@@ -414,8 +489,8 @@
       "BitterSecurity/Decepticon",
       "GetBindu/Bindu",
       "NVIDIA/SkillSpector",
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "OpenByteInc/QuantDinger",
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -529,6 +604,7 @@
     "repositories": [
       "BitterSecurity/Decepticon",
       "GetBindu/Bindu",
+      "OpenByteInc/QuantDinger",
       "assafelovic/gpt-researcher",
       "awarexone/Agentic-Bug-Hunter",
       "confident-ai/deepeval"
@@ -591,18 +667,6 @@
     ]
   },
   {
-    "signal": "RLLM_AGENT_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
-    "signal": "RLLM_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "ROBIN_EVAL_SANDBOX_API_KEY",
     "repositories": [
       "langchain-ai/open-swe"
@@ -633,6 +697,18 @@
     ]
   },
   {
+    "signal": "SEARCH_BING_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "SEARCH_GOOGLE_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
     "signal": "SERPAPI_API_KEY",
     "repositories": [
       "assafelovic/gpt-researcher"
@@ -641,8 +717,7 @@
   {
     "signal": "SERPER_API_KEY",
     "repositories": [
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -670,9 +745,9 @@
     ]
   },
   {
-    "signal": "SWANLAB_API_KEY",
+    "signal": "STRIPE_SECRET_KEY",
     "repositories": [
-      "rllm-org/rllm"
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -682,15 +757,9 @@
     ]
   },
   {
-    "signal": "TINKER_API_KEY",
+    "signal": "TIINGO_API_KEY",
     "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
-    "signal": "TOGETHER_AI_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
@@ -698,7 +767,6 @@
     "repositories": [
       "BitterSecurity/Decepticon",
       "awarexone/Agentic-Bug-Hunter",
-      "rllm-org/rllm",
       "traceloop/openllmetry"
     ]
   },
@@ -706,6 +774,24 @@
     "signal": "TRACELOOP_API_KEY",
     "repositories": [
       "traceloop/openllmetry"
+    ]
+  },
+  {
+    "signal": "TRONGRID_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "TURNSTILE_SECRET_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
+    ]
+  },
+  {
+    "signal": "TWELVE_DATA_API_KEY",
+    "repositories": [
+      "OpenByteInc/QuantDinger"
     ]
   },
   {
