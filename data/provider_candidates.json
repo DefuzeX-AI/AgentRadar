@@ -63,7 +63,6 @@
   {
     "signal": "AZURE_OPENAI_API_KEY",
     "repositories": [
-      "Arize-ai/phoenix",
       "NVIDIA/SkillSpector",
       "assafelovic/gpt-researcher",
       "confident-ai/deepeval",
@@ -154,12 +153,6 @@
     "signal": "CITADEL_API_KEY",
     "repositories": [
       "microsoft/agent-governance-toolkit"
-    ]
-  },
-  {
-    "signal": "CLAW_EVAL_JUDGE_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
     ]
   },
   {
@@ -265,12 +258,6 @@
     ]
   },
   {
-    "signal": "E2B_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "ELEVENLABS_API_KEY",
     "repositories": [
       "confident-ai/deepeval"
@@ -303,8 +290,7 @@
   {
     "signal": "FIRECRAWL_API_KEY",
     "repositories": [
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -353,18 +339,6 @@
     "signal": "GITHUB_PERSONAL_ACCESS_TOKEN",
     "repositories": [
       "assafelovic/gpt-researcher"
-    ]
-  },
-  {
-    "signal": "GOOGLE_GENERATIVE_AI_API_KEY",
-    "repositories": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
-    "signal": "GOOGLE_SEARCH_SECRET_KEY",
-    "repositories": [
-      "rllm-org/rllm"
     ]
   },
   {
@@ -509,8 +483,7 @@
       "GetBindu/Bindu",
       "NVIDIA/SkillSpector",
       "OpenByteInc/QuantDinger",
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -650,18 +623,6 @@
     ]
   },
   {
-    "signal": "PHOENIX_AGENTS_COLLECTOR_API_KEY",
-    "repositories": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
-    "signal": "PHOENIX_API_KEY",
-    "repositories": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
     "signal": "POSTHOG_CLI_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon"
@@ -684,18 +645,6 @@
     "repositories": [
       "BitterSecurity/Decepticon",
       "awarexone/Agentic-Bug-Hunter"
-    ]
-  },
-  {
-    "signal": "RLLM_AGENT_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
-    "signal": "RLLM_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
     ]
   },
   {
@@ -749,8 +698,7 @@
   {
     "signal": "SERPER_API_KEY",
     "repositories": [
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -784,12 +732,6 @@
     ]
   },
   {
-    "signal": "SWANLAB_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "SYNTHETIC_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon"
@@ -802,23 +744,10 @@
     ]
   },
   {
-    "signal": "TINKER_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
-    "signal": "TOGETHER_AI_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "TOGETHER_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon",
       "awarexone/Agentic-Bug-Hunter",
-      "rllm-org/rllm",
       "traceloop/openllmetry"
     ]
   },
