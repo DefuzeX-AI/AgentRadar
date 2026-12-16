@@ -1436,12 +1436,12 @@
   },
   "Arindam200/awesome-ai-apps": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-15T07:05:56Z",
+    "pushed_at": "2026-12-16T10:31:16Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Arize-ai/phoenix": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-16T02:10:17Z",
+    "pushed_at": "2026-12-16T17:58:41Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "Arvo-AI/aurora": {
@@ -1843,7 +1843,7 @@
   },
   "BerriAI/litellm": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-16T02:58:59Z",
+    "pushed_at": "2026-12-16T18:05:00Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Bessouat40/RAGLight": {
@@ -2562,8 +2562,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "2436796bfdc0ad88ceed9f416881605f9c58c4a5",
-    "pushed_at": "2026-12-16T02:54:47Z"
+    "head_sha": "863d7eddb9aed8803e131722dbc11ff5fbbcc1db",
+    "pushed_at": "2026-12-16T18:04:30Z"
   },
   "BjornMelin/docmind-ai-llm": {
     "analysis": {
@@ -3397,8 +3397,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "47eebe3a14f1202d8497e4999e059d29813302b8",
-    "pushed_at": "2026-12-16T02:54:03Z"
+    "head_sha": "3655bb38521dfc2e50c9a0d6aac8b5d17385f3f1",
+    "pushed_at": "2026-12-16T07:21:35Z"
   },
   "ChaitanyaEswarRajeshJakki/gemini-youtube-automation": {
     "analysis": {
@@ -10542,7 +10542,7 @@
   },
   "LearningCircuit/local-deep-research": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-16T02:51:47Z",
+    "pushed_at": "2026-12-16T17:54:56Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "LegalQuants/lq-ai": {
@@ -15180,8 +15180,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "e39c9aa547b5c293ee9eb8cef03bf0bf5f796151",
-    "pushed_at": "2026-12-15T18:26:25Z"
+    "head_sha": "0ccd08856802aa7c71bd8f505dfa2d568ebe78a6",
+    "pushed_at": "2026-12-16T15:57:27Z"
   },
   "OpenDCAI/One-Eval": {
     "analysis": {
@@ -15468,7 +15468,7 @@
   },
   "OpenPipe/ART": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-15T10:20:48Z",
+    "pushed_at": "2026-12-16T06:17:17Z",
     "scan_error": "GitHub rate limit requires a wait longer than 60 seconds"
   },
   "Pan-Chera/Multi-Agent-CAD": {
@@ -21117,8 +21117,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "6614bf2cf954688c21ebcb24904178f03f263608",
-    "pushed_at": "2026-12-15T08:32:54Z"
+    "head_sha": "ca860a1ae125c03001b6b5f3a864a54ed5ca85ef",
+    "pushed_at": "2026-12-16T08:35:45Z"
   },
   "ai-christianson/RA.Aid": {
     "analysis": {
@@ -24277,8 +24277,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "38bfe6814ef48dd9b8787b5f851a3c18236848ef",
-    "pushed_at": "2026-11-28T18:34:39Z"
+    "head_sha": "149aadd22b24f0cd3043d461a3591dea09e2b257",
+    "pushed_at": "2026-12-16T10:50:07Z"
   },
   "awarexone/Agentic-Bug-Hunter": {
     "analysis": {
@@ -26743,7 +26743,7 @@
   },
   "bytedance/deer-flow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-16T02:02:38Z",
+    "pushed_at": "2026-12-16T07:06:52Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "cft0808/edict": {
@@ -29095,7 +29095,7 @@
   },
   "datawhalechina/hello-agents": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-15T14:36:32Z",
+    "pushed_at": "2026-12-16T08:31:49Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "datawhalechina/vibe-blog": {
@@ -31967,7 +31967,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "7a8efd5b27a24be9f9e9201568b7d3a09a67a6bf",
-    "pushed_at": "2026-12-15T13:37:54Z"
+    "pushed_at": "2026-12-16T17:03:03Z"
   },
   "getzep/zep": {
     "analyzer_version": 1,
@@ -33723,7 +33723,7 @@
   },
   "hindsightai/hindsight": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-15T21:31:02Z",
+    "pushed_at": "2026-12-16T18:01:54Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "hinthornw/trustcall": {
@@ -40196,11 +40196,11 @@
     },
     "analyzer_version": 1,
     "head_sha": "72803d70a222b61d882ba0bca8c34c1836d972d5",
-    "pushed_at": "2026-12-15T23:22:51Z"
+    "pushed_at": "2026-12-16T13:10:50Z"
   },
   "langchain-ai/deepagents": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-16T02:55:30Z",
+    "pushed_at": "2026-12-16T17:49:58Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "langchain-ai/langchain": {
@@ -41320,7 +41320,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "3ee2575da492966414032360e45f798945f730d2",
-    "pushed_at": "2026-12-15T23:57:37Z"
+    "pushed_at": "2026-12-16T18:04:29Z"
   },
   "langchain-ai/langchain-aws": {
     "analysis": {
@@ -43047,7 +43047,7 @@
           "type": "import"
         },
         {
-          "line": 583,
+          "line": 599,
           "path": "libs/checkpoint/langgraph/checkpoint/serde/jsonplus.py",
           "type": "import"
         },
@@ -43092,27 +43092,27 @@
           "type": "import"
         },
         {
-          "line": 30,
-          "path": "libs/checkpoint/tests/test_jsonplus.py",
-          "type": "import"
-        },
-        {
-          "line": 31,
-          "path": "libs/checkpoint/tests/test_jsonplus.py",
-          "type": "import"
-        },
-        {
           "line": 32,
           "path": "libs/checkpoint/tests/test_jsonplus.py",
           "type": "import"
         },
         {
-          "line": 36,
+          "line": 33,
           "path": "libs/checkpoint/tests/test_jsonplus.py",
           "type": "import"
         },
         {
-          "line": 49,
+          "line": 34,
+          "path": "libs/checkpoint/tests/test_jsonplus.py",
+          "type": "import"
+        },
+        {
+          "line": 38,
+          "path": "libs/checkpoint/tests/test_jsonplus.py",
+          "type": "import"
+        },
+        {
+          "line": 51,
           "path": "libs/checkpoint/tests/test_jsonplus.py",
           "type": "import"
         },
@@ -44922,57 +44922,47 @@
           "type": "import"
         },
         {
-          "line": 46,
+          "line": 48,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 47,
+          "line": 49,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 53,
+          "line": 55,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 57,
+          "line": 59,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 58,
+          "line": 60,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 66,
+          "line": 68,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 91,
+          "line": 93,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 92,
+          "line": 94,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 96,
-          "path": "libs/langgraph/langgraph/pregel/main.py",
-          "type": "import"
-        },
-        {
-          "line": 103,
-          "path": "libs/langgraph/langgraph/pregel/main.py",
-          "type": "import"
-        },
-        {
-          "line": 104,
+          "line": 98,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -44982,12 +44972,12 @@
           "type": "import"
         },
         {
-          "line": 111,
+          "line": 106,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 112,
+          "line": 107,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -45012,32 +45002,32 @@
           "type": "import"
         },
         {
-          "line": 123,
+          "line": 117,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 124,
+          "line": 118,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 132,
+          "line": 125,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 133,
+          "line": 126,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 149,
+          "line": 134,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 150,
+          "line": 135,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -45047,17 +45037,17 @@
           "type": "import"
         },
         {
-          "line": 155,
+          "line": 152,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 160,
+          "line": 153,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 161,
+          "line": 157,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -45082,12 +45072,12 @@
           "type": "import"
         },
         {
-          "line": 169,
+          "line": 166,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 170,
+          "line": 167,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -45107,12 +45097,12 @@
           "type": "import"
         },
         {
-          "line": 180,
+          "line": 174,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 181,
+          "line": 175,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -45127,17 +45117,27 @@
           "type": "import"
         },
         {
-          "line": 189,
+          "line": 184,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 205,
+          "line": 185,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
         {
-          "line": 206,
+          "line": 191,
+          "path": "libs/langgraph/langgraph/pregel/main.py",
+          "type": "import"
+        },
+        {
+          "line": 207,
+          "path": "libs/langgraph/langgraph/pregel/main.py",
+          "type": "import"
+        },
+        {
+          "line": 208,
           "path": "libs/langgraph/langgraph/pregel/main.py",
           "type": "import"
         },
@@ -46272,22 +46272,22 @@
           "type": "import"
         },
         {
-          "line": 122,
-          "path": "libs/langgraph/tests/test_deprecation.py",
-          "type": "import"
-        },
-        {
           "line": 128,
           "path": "libs/langgraph/tests/test_deprecation.py",
           "type": "import"
         },
         {
-          "line": 136,
+          "line": 134,
           "path": "libs/langgraph/tests/test_deprecation.py",
           "type": "import"
         },
         {
-          "line": 229,
+          "line": 142,
+          "path": "libs/langgraph/tests/test_deprecation.py",
+          "type": "import"
+        },
+        {
+          "line": 235,
           "path": "libs/langgraph/tests/test_deprecation.py",
           "type": "import"
         },
@@ -50005,8 +50005,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "e9711e6a0177877dde3ba2dfa08dbba69f678a7e",
-    "pushed_at": "2026-12-15T18:57:53Z"
+    "head_sha": "7e673f6171dc7550f0b357f24ac5dcb645ed4c62",
+    "pushed_at": "2026-12-16T17:53:02Z"
   },
   "langchain-ai/langgraph-bigtool": {
     "analysis": {
@@ -51722,8 +51722,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "c8b10fed23166d59ad37e8c9e41d515df9b6cb60",
-    "pushed_at": "2026-12-16T02:19:50Z"
+    "head_sha": "de76e1a5f25cd69d8d43ad537b962d3e9a11cdf5",
+    "pushed_at": "2026-12-16T17:00:25Z"
   },
   "langchain-ai/openevals": {
     "analysis": {
@@ -56121,8 +56121,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "0cb85aede67ed1f814ec3e243f6c02622c902208",
-    "pushed_at": "2026-12-16T01:25:43Z"
+    "head_sha": "01e71093f862b7a76d83384433f7be3a955da06e",
+    "pushed_at": "2026-12-16T11:30:24Z"
   },
   "mfmezger/conversational-agent-langchain": {
     "analysis": {
@@ -56703,8 +56703,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "9a34cb44b9c0cc6d73d0bf2f2f7ff1112678df1c",
-    "pushed_at": "2026-12-15T16:29:21Z"
+    "head_sha": "b455f4ea34b27182629305c0c5f218d2e8590163",
+    "pushed_at": "2026-12-16T16:06:21Z"
   },
   "midodimori/langrepl": {
     "analysis": {
@@ -57172,7 +57172,7 @@
   },
   "mlflow/mlflow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-16T02:57:07Z",
+    "pushed_at": "2026-12-16T18:04:31Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "modelscope/easydistill": {
@@ -70947,8 +70947,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "3de9b82dc468d33bd07aa6e906be185121e99fdf",
-    "pushed_at": "2026-12-16T02:45:53Z"
+    "head_sha": "2833537e66bb737221cd5413e29479854ec11521",
+    "pushed_at": "2026-12-16T13:15:20Z"
   },
   "trpc-group/trpc-agent-python": {
     "analysis": {
@@ -73315,7 +73315,7 @@
   },
   "volcengine/OpenViking": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-15T17:36:34Z",
+    "pushed_at": "2026-12-16T15:23:36Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "vstorm-co/full-stack-ai-agent-template": {
@@ -74956,9 +74956,10 @@
         "scikit-learn",
         "sqlalchemy",
         "uvicorn",
+        "websockets",
         "xlrd"
       ],
-      "direct_dependency_count": 54,
+      "direct_dependency_count": 55,
       "direction": "data_sql",
       "external_apis_confirmed": [
         {
@@ -75230,6 +75231,11 @@
           "type": "import"
         },
         {
+          "line": 15,
+          "path": "backend/test/unit/workspace/test_agent_workspace_files.py",
+          "type": "import"
+        },
+        {
           "line": 7,
           "path": "backend/yuxi/infrastructure/postgres/checkpointer.py",
           "type": "import"
@@ -75300,12 +75306,17 @@
           "type": "import"
         },
         {
-          "line": 25,
+          "line": 27,
           "path": "backend/yuxi/modules/agents/runtime/middlewares/summary.py",
           "type": "import"
         },
         {
-          "line": 26,
+          "line": 28,
+          "path": "backend/yuxi/modules/agents/runtime/middlewares/summary.py",
+          "type": "import"
+        },
+        {
+          "line": 29,
           "path": "backend/yuxi/modules/agents/runtime/middlewares/summary.py",
           "type": "import"
         },
@@ -75320,7 +75331,7 @@
           "type": "import"
         },
         {
-          "line": 21,
+          "line": 20,
           "path": "backend/yuxi/modules/agents/runtime/middlewares/tool_media.py",
           "type": "import"
         },
@@ -75330,7 +75341,7 @@
           "type": "import"
         },
         {
-          "line": 9,
+          "line": 10,
           "path": "backend/yuxi/modules/agents/tool_results.py",
           "type": "import"
         },
@@ -75446,8 +75457,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "08fee19b0650e8987f850e312194e3cccf7c927a",
-    "pushed_at": "2026-12-15T12:22:51Z"
+    "head_sha": "9eb99ad558fd41e10a41c782bd0e03bce1e142a9",
+    "pushed_at": "2026-12-16T14:32:53Z"
   },
   "xiongQvQ/AI_Find_Customer": {
     "analysis": {

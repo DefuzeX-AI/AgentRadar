@@ -3,8 +3,8 @@
     "repo": "NandhaKishorM/laya",
     "url": "https://github.com/NandhaKishorM/laya",
     "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "github_stars": 36376,
-    "github_forks": 3258,
+    "github_stars": 36394,
+    "github_forks": 3259,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-14T20:48:33Z",
@@ -88,14 +88,30 @@
     "repo": "assafelovic/gpt-researcher",
     "url": "https://github.com/assafelovic/gpt-researcher",
     "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-    "github_stars": 31193,
-    "github_forks": 4329,
+    "github_stars": 31200,
+    "github_forks": 4328,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-11-28T18:34:39Z",
-    "head_sha": "38bfe6814ef48dd9b8787b5f851a3c18236848ef",
-    "agent_factories_confirmed": 0,
-    "conditional_edges_confirmed": 3,
+    "last_push": "2026-12-16T10:50:07Z",
+    "head_sha": "149aadd22b24f0cd3043d461a3591dea09e2b257",
+    "langgraph_status": "confirmed",
+    "langgraph_evidence": [
+      {
+        "type": "import",
+        "path": "multi_agents/agents/editor.py",
+        "line": 5
+      },
+      {
+        "type": "import",
+        "path": "multi_agents/agents/orchestrator.py",
+        "line": 4
+      }
+    ],
+    "langgraph_dependency": true,
+    "tutorial_only": false,
+    "project_kind": "agent_project",
+    "direction": "research_agent",
+    "direct_dependency_count": 172,
     "direct_dependencies": [
       "ag2",
       "aiofiles",
@@ -270,76 +286,74 @@
       "zopfli",
       "zstandard"
     ],
-    "direct_dependency_count": 172,
-    "direction": "research_agent",
     "external_apis_confirmed": [
       {
+        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "anthropic"
+        ]
       },
       {
+        "provider": "exa",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "exa"
+        ]
       },
       {
+        "provider": "fireworks",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "fireworks"
+        ]
       },
       {
+        "provider": "google_genai",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "google_genai"
+        ]
       },
       {
+        "provider": "groq",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "groq"
+        ]
       },
       {
+        "provider": "mistral",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "mistral"
+        ]
       },
       {
+        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "openai"
+        ]
       },
       {
+        "provider": "tavily",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "tavily"
+        ]
       }
     ],
     "external_apis_unknown": [
@@ -373,20 +387,7 @@
       "VOYAGE_API_KEY",
       "XQUIK_API_KEY"
     ],
-    "langgraph_dependency": true,
-    "langgraph_evidence": [
-      {
-        "line": 5,
-        "path": "multi_agents/agents/editor.py",
-        "type": "import"
-      },
-      {
-        "line": 4,
-        "path": "multi_agents/agents/orchestrator.py",
-        "type": "import"
-      }
-    ],
-    "langgraph_status": "confirmed",
+    "nodes_confirmed": 11,
     "node_names_confirmed": [
       "researcher",
       "reviewer",
@@ -400,51 +401,29 @@
       "publisher",
       "human"
     ],
-    "nodes_confirmed": 11,
     "nodes_dynamic_unknown": false,
-    "project_kind": "agent_project",
-    "state_field_names_confirmed": [],
+    "conditional_edges_confirmed": 3,
     "state_fields_confirmed": 0,
-    "state_fields_unknown": true,
-    "subagent_names_confirmed": [],
+    "state_field_names_confirmed": [],
+    "agent_factories_confirmed": 0,
     "subagents_confirmed": 0,
+    "subagent_names_confirmed": [],
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "tutorial_only": false
+    "state_fields_unknown": true
   },
   {
     "repo": "NVIDIA/SkillSpector",
     "url": "https://github.com/NVIDIA/SkillSpector",
     "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-    "github_stars": 29810,
-    "github_forks": 2716,
+    "github_stars": 29870,
+    "github_forks": 2726,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-15T23:02:05Z",
     "head_sha": "507556b02a3025923859f9e6bc3b539d46ef8c4e",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "src/skillspector/graph.py",
-        "line": 31
-      },
-      {
-        "type": "import",
-        "path": "tests/nodes/analyzers/test_shared_python_ast.py",
-        "line": 14
-      },
-      {
-        "type": "import",
-        "path": "tests/nodes/test_build_context.py",
-        "line": 36
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "agent_project",
-    "direction": "unknown",
-    "direct_dependency_count": 38,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 0,
     "direct_dependencies": [
       "boto3",
       "build",
@@ -485,24 +464,26 @@
       "virtualenv",
       "yara-python"
     ],
+    "direct_dependency_count": 38,
+    "direction": "unknown",
     "external_apis_confirmed": [
       {
-        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "anthropic"
       },
       {
-        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "openai"
       }
     ],
     "external_apis_unknown": [
@@ -511,7 +492,25 @@
       "MINIMAX_API_KEY",
       "SKILLSPECTOR_COMPAT_API_KEY"
     ],
-    "nodes_confirmed": 6,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 31,
+        "path": "src/skillspector/graph.py",
+        "type": "import"
+      },
+      {
+        "line": 14,
+        "path": "tests/nodes/analyzers/test_shared_python_ast.py",
+        "type": "import"
+      },
+      {
+        "line": 36,
+        "path": "tests/nodes/test_build_context.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "resolve_input",
       "build_context",
@@ -520,23 +519,24 @@
       "finalize_inspection_ledger",
       "report"
     ],
+    "nodes_confirmed": 6,
     "nodes_dynamic_unknown": true,
-    "conditional_edges_confirmed": 0,
-    "state_fields_confirmed": 0,
+    "project_kind": "agent_project",
     "state_field_names_confirmed": [],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 0,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "confident-ai/deepeval",
     "url": "https://github.com/confident-ai/deepeval",
     "description": "The LLM Evaluation Framework",
-    "github_stars": 20267,
-    "github_forks": 2435,
+    "github_stars": 20287,
+    "github_forks": 2440,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-15T01:50:32Z",
@@ -898,12 +898,12 @@
     "repo": "Canner/WrenAI",
     "url": "https://github.com/Canner/WrenAI",
     "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
-    "github_stars": 18565,
+    "github_stars": 18568,
     "github_forks": 2150,
     "primary_language": "Python",
     "license": "NOASSERTION",
-    "last_push": "2026-12-16T02:54:03Z",
-    "head_sha": "47eebe3a14f1202d8497e4999e059d29813302b8",
+    "last_push": "2026-12-16T07:21:35Z",
+    "head_sha": "3655bb38521dfc2e50c9a0d6aac8b5d17385f3f1",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1030,12 +1030,12 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
-    "github_stars": 16294,
-    "github_forks": 2903,
+    "github_stars": 17540,
+    "github_forks": 3101,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-16T02:54:47Z",
-    "head_sha": "2436796bfdc0ad88ceed9f416881605f9c58c4a5",
+    "last_push": "2026-12-16T18:04:30Z",
+    "head_sha": "863d7eddb9aed8803e131722dbc11ff5fbbcc1db",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1640,12 +1640,12 @@
     "repo": "OpenByteInc/QuantDinger",
     "url": "https://github.com/OpenByteInc/QuantDinger",
     "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
-    "github_stars": 14423,
-    "github_forks": 2942,
+    "github_stars": 14447,
+    "github_forks": 2946,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-15T18:26:25Z",
-    "head_sha": "e39c9aa547b5c293ee9eb8cef03bf0bf5f796151",
+    "last_push": "2026-12-16T15:57:27Z",
+    "head_sha": "0ccd08856802aa7c71bd8f505dfa2d568ebe78a6",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1802,12 +1802,12 @@
     "repo": "langchain-ai/open-swe",
     "url": "https://github.com/langchain-ai/open-swe",
     "description": "An Open-Source Asynchronous Coding Agent",
-    "github_stars": 11316,
-    "github_forks": 1326,
+    "github_stars": 11318,
+    "github_forks": 1325,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-16T02:19:50Z",
-    "head_sha": "c8b10fed23166d59ad37e8c9e41d515df9b6cb60",
+    "last_push": "2026-12-16T17:00:25Z",
+    "head_sha": "de76e1a5f25cd69d8d43ad537b962d3e9a11cdf5",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -2958,12 +2958,12 @@
     "repo": "xerrors/Yuxi",
     "url": "https://github.com/xerrors/Yuxi",
     "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
-    "github_stars": 7844,
-    "github_forks": 1313,
+    "github_stars": 7847,
+    "github_forks": 1314,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-15T12:22:51Z",
-    "head_sha": "08fee19b0650e8987f850e312194e3cccf7c927a",
+    "last_push": "2026-12-16T14:32:53Z",
+    "head_sha": "9eb99ad558fd41e10a41c782bd0e03bce1e142a9",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -3203,6 +3203,11 @@
       },
       {
         "type": "import",
+        "path": "backend/test/unit/workspace/test_agent_workspace_files.py",
+        "line": 15
+      },
+      {
+        "type": "import",
         "path": "backend/yuxi/infrastructure/postgres/checkpointer.py",
         "line": 7
       },
@@ -3274,12 +3279,17 @@
       {
         "type": "import",
         "path": "backend/yuxi/modules/agents/runtime/middlewares/summary.py",
-        "line": 25
+        "line": 27
       },
       {
         "type": "import",
         "path": "backend/yuxi/modules/agents/runtime/middlewares/summary.py",
-        "line": 26
+        "line": 28
+      },
+      {
+        "type": "import",
+        "path": "backend/yuxi/modules/agents/runtime/middlewares/summary.py",
+        "line": 29
       },
       {
         "type": "import",
@@ -3294,7 +3304,7 @@
       {
         "type": "import",
         "path": "backend/yuxi/modules/agents/runtime/middlewares/tool_media.py",
-        "line": 21
+        "line": 20
       },
       {
         "type": "import",
@@ -3304,7 +3314,7 @@
       {
         "type": "import",
         "path": "backend/yuxi/modules/agents/tool_results.py",
-        "line": 9
+        "line": 10
       },
       {
         "type": "import",
@@ -3376,7 +3386,7 @@
     "tutorial_only": false,
     "project_kind": "agent_project",
     "direction": "data_sql",
-    "direct_dependency_count": 54,
+    "direct_dependency_count": 55,
     "direct_dependencies": [
       "aiofiles",
       "aiohttp",
@@ -3431,6 +3441,7 @@
       "scikit-learn",
       "sqlalchemy",
       "uvicorn",
+      "websockets",
       "xlrd"
     ],
     "external_apis_confirmed": [
@@ -3513,12 +3524,12 @@
     "repo": "traceloop/openllmetry",
     "url": "https://github.com/traceloop/openllmetry",
     "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
-    "github_stars": 7582,
+    "github_stars": 7583,
     "github_forks": 1241,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-16T02:45:53Z",
-    "head_sha": "3de9b82dc468d33bd07aa6e906be185121e99fdf",
+    "last_push": "2026-12-16T13:15:20Z",
+    "head_sha": "2833537e66bb737221cd5413e29479854ec11521",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -3829,12 +3840,12 @@
     "repo": "microsoft/agent-governance-toolkit",
     "url": "https://github.com/microsoft/agent-governance-toolkit",
     "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-    "github_stars": 6663,
-    "github_forks": 1102,
+    "github_stars": 6664,
+    "github_forks": 1103,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-15T16:29:21Z",
-    "head_sha": "9a34cb44b9c0cc6d73d0bf2f2f7ff1112678df1c",
+    "last_push": "2026-12-16T16:06:21Z",
+    "head_sha": "b455f4ea34b27182629305c0c5f218d2e8590163",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -4153,7 +4164,7 @@
     "github_forks": 1493,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-15T23:22:51Z",
+    "last_push": "2026-12-16T13:10:50Z",
     "head_sha": "72803d70a222b61d882ba0bca8c34c1836d972d5",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
@@ -4349,7 +4360,7 @@
     "repo": "awarexone/Agentic-Bug-Hunter",
     "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
     "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
-    "github_stars": 6325,
+    "github_stars": 6329,
     "github_forks": 1152,
     "primary_language": "Python",
     "license": "MIT",
