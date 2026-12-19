@@ -156,12 +156,6 @@
     ]
   },
   {
-    "signal": "CLAW_EVAL_JUDGE_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "CLOUDFLARE_AI_GATEWAY_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon"
@@ -270,12 +264,6 @@
     ]
   },
   {
-    "signal": "E2B_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "E2E_SANDBOX_API_KEY",
     "repositories": [
       "langchain-ai/open-swe"
@@ -314,8 +302,7 @@
   {
     "signal": "FIRECRAWL_API_KEY",
     "repositories": [
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -364,12 +351,6 @@
     "signal": "GITHUB_PERSONAL_ACCESS_TOKEN",
     "repositories": [
       "assafelovic/gpt-researcher"
-    ]
-  },
-  {
-    "signal": "GOOGLE_SEARCH_SECRET_KEY",
-    "repositories": [
-      "rllm-org/rllm"
     ]
   },
   {
@@ -514,8 +495,7 @@
       "GetBindu/Bindu",
       "NVIDIA/SkillSpector",
       "OpenByteInc/QuantDinger",
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -680,15 +660,9 @@
     ]
   },
   {
-    "signal": "RLLM_AGENT_API_KEY",
+    "signal": "REVIEWER_EVAL_LANGSMITH_API_KEY",
     "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
-    "signal": "RLLM_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
+      "langchain-ai/open-swe"
     ]
   },
   {
@@ -748,8 +722,7 @@
   {
     "signal": "SERPER_API_KEY",
     "repositories": [
-      "assafelovic/gpt-researcher",
-      "rllm-org/rllm"
+      "assafelovic/gpt-researcher"
     ]
   },
   {
@@ -783,12 +756,6 @@
     ]
   },
   {
-    "signal": "SWANLAB_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "SYNTHETIC_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon"
@@ -801,23 +768,10 @@
     ]
   },
   {
-    "signal": "TINKER_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
-    "signal": "TOGETHER_AI_API_KEY",
-    "repositories": [
-      "rllm-org/rllm"
-    ]
-  },
-  {
     "signal": "TOGETHER_API_KEY",
     "repositories": [
       "BitterSecurity/Decepticon",
       "awarexone/Agentic-Bug-Hunter",
-      "rllm-org/rllm",
       "traceloop/openllmetry"
     ]
   },

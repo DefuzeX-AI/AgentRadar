@@ -3,30 +3,14 @@
     "repo": "NandhaKishorM/laya",
     "url": "https://github.com/NandhaKishorM/laya",
     "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "github_stars": 36417,
+    "github_stars": 36429,
     "github_forks": 3262,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-18T04:03:22Z",
     "head_sha": "8b752e8c84b4a53e35fb8e6b41887921c36572ad",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "examples/langchain_quickstart.py",
-        "line": 100
-      },
-      {
-        "type": "import",
-        "path": "tests/test_langchain_real_mode.py",
-        "line": 207
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "unknown",
-    "direction": "rag_knowledge",
-    "direct_dependency_count": 28,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 0,
     "direct_dependencies": [
       "agno",
       "crewai",
@@ -57,45 +41,77 @@
       "vegaml",
       "zensical"
     ],
+    "direct_dependency_count": 28,
+    "direction": "rag_knowledge",
     "external_apis_confirmed": [],
     "external_apis_unknown": [
       "LAYA_API_KEY",
       "TYPESAFE_API_KEY"
     ],
-    "nodes_confirmed": 4,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 100,
+        "path": "examples/langchain_quickstart.py",
+        "type": "import"
+      },
+      {
+        "line": 207,
+        "path": "tests/test_langchain_real_mode.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "billing_agent",
       "technical_agent",
       "sales_agent",
       "human_agent"
     ],
+    "nodes_confirmed": 4,
     "nodes_dynamic_unknown": true,
-    "conditional_edges_confirmed": 0,
-    "state_fields_confirmed": 3,
+    "project_kind": "unknown",
     "state_field_names_confirmed": [
       "input",
       "response",
       "visited"
     ],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 3,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "assafelovic/gpt-researcher",
     "url": "https://github.com/assafelovic/gpt-researcher",
     "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-    "github_stars": 31231,
-    "github_forks": 4335,
+    "github_stars": 31244,
+    "github_forks": 4339,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-16T10:50:07Z",
-    "head_sha": "149aadd22b24f0cd3043d461a3591dea09e2b257",
-    "agent_factories_confirmed": 0,
-    "conditional_edges_confirmed": 3,
+    "last_push": "2026-12-19T09:31:54Z",
+    "head_sha": "972de01cdb27dd5008f165d54cf813189b2a2d2e",
+    "langgraph_status": "confirmed",
+    "langgraph_evidence": [
+      {
+        "type": "import",
+        "path": "multi_agents/agents/editor.py",
+        "line": 5
+      },
+      {
+        "type": "import",
+        "path": "multi_agents/agents/orchestrator.py",
+        "line": 4
+      }
+    ],
+    "langgraph_dependency": true,
+    "tutorial_only": false,
+    "project_kind": "agent_project",
+    "direction": "research_agent",
+    "direct_dependency_count": 172,
     "direct_dependencies": [
       "ag2",
       "aiofiles",
@@ -270,76 +286,74 @@
       "zopfli",
       "zstandard"
     ],
-    "direct_dependency_count": 172,
-    "direction": "research_agent",
     "external_apis_confirmed": [
       {
+        "provider": "anthropic",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "anthropic"
+        ]
       },
       {
+        "provider": "exa",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "exa"
+        ]
       },
       {
+        "provider": "fireworks",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "fireworks"
+        ]
       },
       {
+        "provider": "google_genai",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "google_genai"
+        ]
       },
       {
+        "provider": "groq",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "groq"
+        ]
       },
       {
+        "provider": "mistral",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import"
-        ],
-        "provider": "mistral"
+        ]
       },
       {
+        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "openai"
+        ]
       },
       {
+        "provider": "tavily",
         "access_model": "commercial_or_free_tier",
         "evidence": [
           "dependency",
           "import",
           "environment_variable"
-        ],
-        "provider": "tavily"
+        ]
       }
     ],
     "external_apis_unknown": [
@@ -373,20 +387,7 @@
       "VOYAGE_API_KEY",
       "XQUIK_API_KEY"
     ],
-    "langgraph_dependency": true,
-    "langgraph_evidence": [
-      {
-        "line": 5,
-        "path": "multi_agents/agents/editor.py",
-        "type": "import"
-      },
-      {
-        "line": 4,
-        "path": "multi_agents/agents/orchestrator.py",
-        "type": "import"
-      }
-    ],
-    "langgraph_status": "confirmed",
+    "nodes_confirmed": 11,
     "node_names_confirmed": [
       "researcher",
       "reviewer",
@@ -400,28 +401,27 @@
       "publisher",
       "human"
     ],
-    "nodes_confirmed": 11,
     "nodes_dynamic_unknown": false,
-    "project_kind": "agent_project",
-    "state_field_names_confirmed": [],
+    "conditional_edges_confirmed": 3,
     "state_fields_confirmed": 0,
-    "state_fields_unknown": true,
-    "subagent_names_confirmed": [],
+    "state_field_names_confirmed": [],
+    "agent_factories_confirmed": 0,
     "subagents_confirmed": 0,
+    "subagent_names_confirmed": [],
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "tutorial_only": false
+    "state_fields_unknown": true
   },
   {
     "repo": "NVIDIA/SkillSpector",
     "url": "https://github.com/NVIDIA/SkillSpector",
     "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-    "github_stars": 29991,
-    "github_forks": 2747,
+    "github_stars": 30037,
+    "github_forks": 2760,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-17T19:51:12Z",
-    "head_sha": "7f92245f0cbe2dbb0fc4216e8a38c78de5df028c",
+    "last_push": "2026-12-18T19:04:22Z",
+    "head_sha": "c41a67a6e4a1832d0af964e4880f3f930863f602",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -535,8 +535,8 @@
     "repo": "confident-ai/deepeval",
     "url": "https://github.com/confident-ai/deepeval",
     "description": "The LLM Evaluation Framework",
-    "github_stars": 20322,
-    "github_forks": 2462,
+    "github_stars": 20336,
+    "github_forks": 2472,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-15T01:50:32Z",
@@ -898,12 +898,12 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
-    "github_stars": 19717,
-    "github_forks": 3312,
+    "github_stars": 20296,
+    "github_forks": 3407,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-18T13:22:09Z",
-    "head_sha": "77df1319fd403791ddbd2ebf077b09631c7c77f9",
+    "last_push": "2026-12-19T12:07:51Z",
+    "head_sha": "06c5d4e7fa092cd016b7d34014f2a39f9ff17678",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1518,45 +1518,14 @@
     "repo": "Canner/WrenAI",
     "url": "https://github.com/Canner/WrenAI",
     "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
-    "github_stars": 18584,
-    "github_forks": 2158,
+    "github_stars": 18588,
+    "github_forks": 2160,
     "primary_language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-12-18T11:24:21Z",
     "head_sha": "8062c1b620a134739e36ea20fc8df9d5ae218be0",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
-        "line": 61
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
-        "line": 62
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
-        "line": 63
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
-        "line": 17
-      },
-      {
-        "type": "import",
-        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
-        "line": 18
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "agent_project",
-    "direction": "coding_agent",
-    "direct_dependency_count": 57,
+    "agent_factories_confirmed": 0,
+    "conditional_edges_confirmed": 1,
     "direct_dependencies": [
       "boto3",
       "clickhouse-connect",
@@ -1616,46 +1585,77 @@
       "wren-core-py",
       "wrenai"
     ],
+    "direct_dependency_count": 57,
+    "direction": "coding_agent",
     "external_apis_confirmed": [
       {
-        "provider": "openai",
         "access_model": "commercial",
         "evidence": [
           "import",
           "environment_variable"
-        ]
+        ],
+        "provider": "openai"
       }
     ],
     "external_apis_unknown": [],
-    "nodes_confirmed": 3,
+    "langgraph_dependency": true,
+    "langgraph_evidence": [
+      {
+        "line": 61,
+        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
+        "type": "import"
+      },
+      {
+        "line": 62,
+        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
+        "type": "import"
+      },
+      {
+        "line": 63,
+        "path": "sdk/wren-langchain/examples/langgraph_demo.py",
+        "type": "import"
+      },
+      {
+        "line": 17,
+        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
+        "type": "import"
+      },
+      {
+        "line": 18,
+        "path": "sdk/wren-langchain/tests/integration/test_langgraph_toolnode.py",
+        "type": "import"
+      }
+    ],
+    "langgraph_status": "confirmed",
     "node_names_confirmed": [
       "agent",
       "tools",
       "tools"
     ],
+    "nodes_confirmed": 3,
     "nodes_dynamic_unknown": false,
-    "conditional_edges_confirmed": 1,
-    "state_fields_confirmed": 1,
+    "project_kind": "agent_project",
     "state_field_names_confirmed": [
       "messages"
     ],
-    "agent_factories_confirmed": 0,
-    "subagents_confirmed": 0,
+    "state_fields_confirmed": 1,
+    "state_fields_unknown": true,
     "subagent_names_confirmed": [],
+    "subagents_confirmed": 0,
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
+    "tutorial_only": false
   },
   {
     "repo": "OpenByteInc/QuantDinger",
     "url": "https://github.com/OpenByteInc/QuantDinger",
     "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
-    "github_stars": 14502,
-    "github_forks": 2961,
+    "github_stars": 14528,
+    "github_forks": 2965,
     "primary_language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-18T09:19:17Z",
-    "head_sha": "f9d7eba29f4c748a78bd2c1a02184e86ecb18a9f",
+    "last_push": "2026-12-18T15:35:20Z",
+    "head_sha": "b46e6a3e589d8f51a8b0232c99a8d0c48643a0de",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1813,12 +1813,12 @@
     "repo": "langchain-ai/open-swe",
     "url": "https://github.com/langchain-ai/open-swe",
     "description": "An Open-Source Asynchronous Coding Agent",
-    "github_stars": 11331,
+    "github_stars": 11333,
     "github_forks": 1326,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-18T12:20:23Z",
-    "head_sha": "00cbcab5a010633fc03002c0d690908c81645e3d",
+    "last_push": "2026-12-19T12:18:32Z",
+    "head_sha": "15d04b02fefd131ad8d5b94739aebe427d75bc64",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
       {
@@ -1889,7 +1889,7 @@
       {
         "type": "import",
         "path": "mda/rt/model_calls.py",
-        "line": 63
+        "line": 73
       },
       {
         "type": "import",
@@ -1949,12 +1949,12 @@
       {
         "type": "import",
         "path": "mda/rt/subdir_agents.py",
-        "line": 15
+        "line": 17
       },
       {
         "type": "import",
         "path": "mda/rt/subdir_agents.py",
-        "line": 16
+        "line": 18
       },
       {
         "type": "import",
@@ -2079,12 +2079,12 @@
       {
         "type": "import",
         "path": "mda/tests/test_model_calls.py",
-        "line": 55
+        "line": 58
       },
       {
         "type": "import",
         "path": "mda/tests/test_model_calls.py",
-        "line": 56
+        "line": 59
       },
       {
         "type": "import",
@@ -2129,12 +2129,12 @@
       {
         "type": "import",
         "path": "mda/tests/test_shared_graph.py",
-        "line": 1633
+        "line": 1711
       },
       {
         "type": "import",
         "path": "mda/tests/test_shared_graph.py",
-        "line": 2004
+        "line": 2082
       },
       {
         "type": "import",
@@ -2285,6 +2285,11 @@
         "type": "import",
         "path": "openswe/mcp/caller.py",
         "line": 120
+      },
+      {
+        "type": "import",
+        "path": "openswe/mcp/choices.py",
+        "line": 21
       },
       {
         "type": "import",
@@ -2559,7 +2564,7 @@
       {
         "type": "import",
         "path": "templates/robin-slack/standalone/backend.py",
-        "line": 16
+        "line": 17
       },
       {
         "type": "import",
@@ -2659,22 +2664,22 @@
       {
         "type": "import",
         "path": "tests/reviewer/test_agent_api.py",
-        "line": 1796
+        "line": 1851
       },
       {
         "type": "import",
         "path": "tests/reviewer/test_agent_api.py",
-        "line": 1797
+        "line": 1852
       },
       {
         "type": "import",
         "path": "tests/reviewer/test_agent_api.py",
-        "line": 1827
+        "line": 1882
       },
       {
         "type": "import",
         "path": "tests/reviewer/test_agent_api.py",
-        "line": 1924
+        "line": 1979
       },
       {
         "type": "import",
@@ -2814,6 +2819,7 @@
       "E2E_SANDBOX_API_KEY",
       "LANGGRAPH_API_KEY",
       "LANGSMITH_GATEWAY_API_KEY",
+      "REVIEWER_EVAL_LANGSMITH_API_KEY",
       "ROBIN_EVAL_SANDBOX_API_KEY",
       "SANDBOX_E2E_DEPLOYMENTS_API_KEY"
     ],
@@ -2845,7 +2851,7 @@
     "repo": "GetBindu/Bindu",
     "url": "https://github.com/GetBindu/Bindu",
     "description": "Bindu: The identity, communication, and payments layer for AI agents.",
-    "github_stars": 9905,
+    "github_stars": 9901,
     "github_forks": 656,
     "primary_language": "Python",
     "license": "NOASSERTION",
@@ -3562,8 +3568,8 @@
     "repo": "traceloop/openllmetry",
     "url": "https://github.com/traceloop/openllmetry",
     "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
-    "github_stars": 7586,
-    "github_forks": 1246,
+    "github_stars": 7588,
+    "github_forks": 1250,
     "primary_language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-17T11:48:26Z",
@@ -3878,8 +3884,8 @@
     "repo": "microsoft/agent-governance-toolkit",
     "url": "https://github.com/microsoft/agent-governance-toolkit",
     "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-    "github_stars": 6671,
-    "github_forks": 1093,
+    "github_stars": 6674,
+    "github_forks": 1092,
     "primary_language": "Python",
     "license": "MIT",
     "last_push": "2026-12-17T00:33:53Z",
@@ -4195,14 +4201,161 @@
     "tutorial_only": false
   },
   {
+    "repo": "google/agents-cli",
+    "url": "https://github.com/google/agents-cli",
+    "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
+    "github_stars": 6611,
+    "github_forks": 771,
+    "primary_language": "Python",
+    "license": "Apache-2.0",
+    "last_push": "2026-12-18T18:28:43Z",
+    "head_sha": "e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d",
+    "langgraph_status": "confirmed",
+    "langgraph_evidence": [
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/agent.py",
+        "line": 27
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/a2a.py",
+        "line": 49
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/services.py",
+        "line": 38
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/services.py",
+        "line": 39
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/services.py",
+        "line": 74
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/services.py",
+        "line": 75
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/services.py",
+        "line": 89
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/app/app_utils/services.py",
+        "line": 90
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/scripts/eval_generate.py",
+        "line": 186
+      },
+      {
+        "type": "import",
+        "path": "extensions/langchain/template/scripts/run.py",
+        "line": 58
+      }
+    ],
+    "langgraph_dependency": true,
+    "tutorial_only": false,
+    "project_kind": "agent_project",
+    "direction": "coding_agent",
+    "direct_dependency_count": 52,
+    "direct_dependencies": [
+      "a2a-sdk",
+      "anyio",
+      "asyncpg",
+      "backoff",
+      "claude-agent-sdk",
+      "click",
+      "codespell",
+      "cookiecutter",
+      "fastapi",
+      "filelock",
+      "gcsfs",
+      "google-auth",
+      "google-cloud-aiplatform",
+      "google-cloud-bigquery",
+      "google-cloud-logging",
+      "google-cloud-resource-manager",
+      "httpx",
+      "jinja2",
+      "langchain",
+      "langchain-core",
+      "langchain-google-genai",
+      "langgraph",
+      "langgraph-checkpoint-postgres",
+      "langgraph-cli",
+      "openinference-instrumentation-claude-agent-sdk",
+      "opentelemetry-exporter-gcp-logging",
+      "opentelemetry-exporter-gcp-trace",
+      "opentelemetry-exporter-otlp-proto-http",
+      "opentelemetry-instrumentation-genai-langchain",
+      "opentelemetry-instrumentation-google-genai",
+      "opentelemetry-resourcedetector-gcp",
+      "opentelemetry-util-genai",
+      "packaging",
+      "pandas",
+      "pathspec",
+      "protobuf",
+      "psutil",
+      "psycopg",
+      "psycopg-pool",
+      "pydantic",
+      "pyopenssl",
+      "python-dotenv",
+      "pyyaml",
+      "requests",
+      "rich",
+      "ruff",
+      "starlette",
+      "tomlkit",
+      "tqdm",
+      "ty",
+      "uvicorn",
+      "websockets"
+    ],
+    "external_apis_confirmed": [
+      {
+        "provider": "google_genai",
+        "access_model": "commercial_or_free_tier",
+        "evidence": [
+          "dependency",
+          "import",
+          "environment_variable"
+        ]
+      }
+    ],
+    "external_apis_unknown": [],
+    "nodes_confirmed": 0,
+    "node_names_confirmed": [],
+    "nodes_dynamic_unknown": false,
+    "conditional_edges_confirmed": 0,
+    "state_fields_confirmed": 0,
+    "state_field_names_confirmed": [],
+    "agent_factories_confirmed": 0,
+    "subagents_confirmed": 0,
+    "subagent_names_confirmed": [],
+    "subagents_unknown": true,
+    "subgraphs_confirmed": 0,
+    "state_fields_unknown": true
+  },
+  {
     "repo": "langchain-ai/chat-langchain",
     "url": "https://github.com/langchain-ai/chat-langchain",
     "description": null,
-    "github_stars": 6482,
+    "github_stars": 6484,
     "github_forks": 1493,
     "primary_language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-17T19:22:53Z",
+    "last_push": "2026-12-19T13:09:00Z",
     "head_sha": "8814e677d68e27e3728c034ed57abc66ed187008",
     "langgraph_status": "confirmed",
     "langgraph_evidence": [
@@ -4398,8 +4551,8 @@
     "repo": "awarexone/Agentic-Bug-Hunter",
     "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
     "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
-    "github_stars": 6343,
-    "github_forks": 1153,
+    "github_stars": 6354,
+    "github_forks": 1155,
     "primary_language": "Python",
     "license": "MIT",
     "last_push": "2026-11-29T11:23:36Z",
@@ -4515,158 +4668,5 @@
     "subagents_unknown": true,
     "subgraphs_confirmed": 0,
     "tutorial_only": false
-  },
-  {
-    "repo": "rllm-org/rllm",
-    "url": "https://github.com/rllm-org/rllm",
-    "description": "Democratizing Reinforcement Learning for LLMs",
-    "github_stars": 5953,
-    "github_forks": 654,
-    "primary_language": "Python",
-    "license": "Apache-2.0",
-    "last_push": "2026-12-18T03:05:31Z",
-    "head_sha": "61cbf29be16c91f6dd8ae1fde97a248904c5f4c4",
-    "langgraph_status": "confirmed",
-    "langgraph_evidence": [
-      {
-        "type": "import",
-        "path": "cookbooks/agent_frameworks/agentflow/langgraph.py",
-        "line": 7
-      }
-    ],
-    "langgraph_dependency": true,
-    "tutorial_only": false,
-    "project_kind": "unknown",
-    "direction": "research_agent",
-    "direct_dependency_count": 67,
-    "direct_dependencies": [
-      "agentcore-rl-toolkit",
-      "aiosqlite",
-      "antlr4-python3-runtime",
-      "asteval",
-      "click",
-      "codetiming",
-      "datasets",
-      "docker",
-      "e2b-code-interpreter",
-      "fastapi",
-      "firecrawl",
-      "fireworks-ai",
-      "fireworks-training-cookbook",
-      "flash-attn",
-      "google-adk",
-      "google-cloud-bigquery",
-      "gymnasium",
-      "harbor",
-      "httpx",
-      "huggingface-hub",
-      "hydra-core",
-      "kubernetes",
-      "langchain-core",
-      "langchain-openai",
-      "langgraph",
-      "litellm",
-      "mcp",
-      "mypy",
-      "numpy",
-      "openai",
-      "openai-agents",
-      "opentelemetry-sdk",
-      "pandas",
-      "pillow",
-      "polars",
-      "pre-commit",
-      "pyarrow",
-      "pydantic",
-      "pylatexenc",
-      "pytest",
-      "pytest-asyncio",
-      "python-multipart",
-      "pyyaml",
-      "qwen-vl-utils",
-      "ray",
-      "renderers",
-      "requests",
-      "rich",
-      "rllm",
-      "rllm-model-gateway",
-      "ruff",
-      "selenium",
-      "simple-term-menu",
-      "smolagents",
-      "strands-agents",
-      "swebench",
-      "sympy",
-      "tinker",
-      "tinker-cookbook",
-      "together",
-      "torch",
-      "torchvision",
-      "tqdm",
-      "transformers",
-      "uvicorn",
-      "verl",
-      "vllm"
-    ],
-    "external_apis_confirmed": [
-      {
-        "provider": "fireworks",
-        "access_model": "commercial_or_free_tier",
-        "evidence": [
-          "dependency",
-          "import",
-          "environment_variable"
-        ]
-      },
-      {
-        "provider": "google_genai",
-        "access_model": "commercial_or_free_tier",
-        "evidence": [
-          "import"
-        ]
-      },
-      {
-        "provider": "openai",
-        "access_model": "commercial",
-        "evidence": [
-          "dependency",
-          "import",
-          "environment_variable"
-        ]
-      },
-      {
-        "provider": "tavily",
-        "access_model": "commercial_or_free_tier",
-        "evidence": [
-          "environment_variable"
-        ]
-      }
-    ],
-    "external_apis_unknown": [
-      "CLAW_EVAL_JUDGE_API_KEY",
-      "E2B_API_KEY",
-      "FIRECRAWL_API_KEY",
-      "GOOGLE_SEARCH_SECRET_KEY",
-      "MINIMAX_API_KEY",
-      "RLLM_AGENT_API_KEY",
-      "RLLM_API_KEY",
-      "SERPER_API_KEY",
-      "SWANLAB_API_KEY",
-      "TINKER_API_KEY",
-      "TOGETHER_AI_API_KEY",
-      "TOGETHER_API_KEY"
-    ],
-    "nodes_confirmed": 0,
-    "node_names_confirmed": [],
-    "nodes_dynamic_unknown": false,
-    "conditional_edges_confirmed": 0,
-    "state_fields_confirmed": 0,
-    "state_field_names_confirmed": [],
-    "agent_factories_confirmed": 1,
-    "subagents_confirmed": 0,
-    "subagent_names_confirmed": [],
-    "subagents_unknown": true,
-    "subgraphs_confirmed": 0,
-    "state_fields_unknown": true
   }
 ]
