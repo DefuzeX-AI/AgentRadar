@@ -2,18 +2,18 @@
   {
     "repo": "vinta/awesome-python",
     "url": "https://github.com/vinta/awesome-python",
-    "github_stars": 341504,
+    "github_stars": 341725,
     "first_seen": "2026-08-24T21:28:31+00:00",
-    "last_seen": "2026-12-21T16:56:58+00:00",
+    "last_seen": "2026-12-22T15:05:27+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "langchain-ai/langchain",
     "url": "https://github.com/langchain-ai/langchain",
-    "github_stars": 151029,
+    "github_stars": 151093,
     "first_seen": "2026-08-24T21:28:31+00:00",
-    "last_seen": "2026-12-21T16:57:08+00:00",
+    "last_seen": "2026-12-22T15:05:35+00:00",
     "scan_status": "excluded_framework_or_library",
     "detail": null
   },
@@ -38,65 +38,65 @@
   {
     "repo": "datawhalechina/hello-agents",
     "url": "https://github.com/datawhalechina/hello-agents",
-    "github_stars": 90485,
+    "github_stars": 90648,
     "first_seen": "2026-08-24T21:28:52+00:00",
-    "last_seen": "2026-12-21T16:57:08+00:00",
+    "last_seen": "2026-12-22T15:05:35+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "bytedance/deer-flow",
     "url": "https://github.com/bytedance/deer-flow",
-    "github_stars": 86675,
+    "github_stars": 86698,
     "first_seen": "2026-08-24T21:28:40+00:00",
-    "last_seen": "2026-12-21T16:57:13+00:00",
+    "last_seen": "2026-12-22T15:05:40+00:00",
     "scan_status": "scan_failed",
     "detail": "selected source exceeds scan size limit"
   },
   {
     "repo": "ComposioHQ/awesome-claude-skills",
     "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-    "github_stars": 82014,
+    "github_stars": 82071,
     "first_seen": "2026-08-24T21:28:52+00:00",
-    "last_seen": "2026-12-21T16:57:13+00:00",
+    "last_seen": "2026-12-22T15:05:40+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "hindsightai/hindsight",
     "url": "https://github.com/hindsightai/hindsight",
-    "github_stars": 75619,
+    "github_stars": 75834,
     "first_seen": "2026-12-02T04:39:52+00:00",
-    "last_seen": "2026-12-21T16:57:17+00:00",
+    "last_seen": "2026-12-22T15:05:44+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "josephmisiti/awesome-machine-learning",
     "url": "https://github.com/josephmisiti/awesome-machine-learning",
-    "github_stars": 75036,
+    "github_stars": 75037,
     "first_seen": "2026-08-24T21:28:52+00:00",
-    "last_seen": "2026-12-21T16:57:18+00:00",
+    "last_seen": "2026-12-22T15:05:45+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "mem0ai/mem0",
     "url": "https://github.com/mem0ai/mem0",
-    "github_stars": 70792,
+    "github_stars": 70829,
     "first_seen": "2026-08-24T21:28:52+00:00",
-    "last_seen": "2026-12-21T16:57:18+00:00",
+    "last_seen": "2026-12-22T15:05:45+00:00",
     "scan_status": "unknown",
     "detail": null
   },
   {
     "repo": "BerriAI/litellm",
     "url": "https://github.com/BerriAI/litellm",
-    "github_stars": 65450,
+    "github_stars": 65519,
     "first_seen": "2026-08-24T21:29:02+00:00",
-    "last_seen": "2026-12-21T16:58:18+00:00",
+    "last_seen": "2026-12-22T15:06:26+00:00",
     "scan_status": "scan_failed",
-    "detail": "GitHub HTTP 429: https://api.github.com/repos/BerriAI/litellm/tarball/f7f716bb6c115be7b224c295b0b5b225c982b4e6"
+    "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "vectorize-io/hindsight",
@@ -110,36 +110,36 @@
   {
     "repo": "langchain-ai/langgraph",
     "url": "https://github.com/langchain-ai/langgraph",
-    "github_stars": 46602,
+    "github_stars": 46643,
     "first_seen": "2026-08-24T21:29:02+00:00",
-    "last_seen": "2026-12-21T16:58:24+00:00",
+    "last_seen": "2026-12-22T15:06:31+00:00",
     "scan_status": "excluded_framework_or_library",
     "detail": null
   },
   {
     "repo": "volcengine/OpenViking",
     "url": "https://github.com/volcengine/OpenViking",
-    "github_stars": 43932,
+    "github_stars": 43964,
     "first_seen": "2026-08-24T21:29:12+00:00",
-    "last_seen": "2026-12-21T16:58:27+00:00",
+    "last_seen": "2026-12-22T15:06:36+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "ashishpatel26/500-AI-Agents-Projects",
     "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
-    "github_stars": 41422,
+    "github_stars": 41432,
     "first_seen": "2026-08-24T21:29:02+00:00",
-    "last_seen": "2026-12-21T16:58:27+00:00",
+    "last_seen": "2026-12-22T15:06:37+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "NandhaKishorM/laya",
     "url": "https://github.com/NandhaKishorM/laya",
-    "github_stars": 36458,
+    "github_stars": 36475,
     "first_seen": "2026-09-24T12:47:08+00:00",
-    "last_seen": "2026-12-21T16:58:27+00:00",
+    "last_seen": "2026-12-22T15:06:37+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
@@ -155,54 +155,54 @@
   {
     "repo": "getzep/graphiti",
     "url": "https://github.com/getzep/graphiti",
-    "github_stars": 33728,
+    "github_stars": 33756,
     "first_seen": "2026-08-24T21:29:12+00:00",
-    "last_seen": "2026-12-21T16:58:30+00:00",
+    "last_seen": "2026-12-22T15:06:37+00:00",
     "scan_status": "probable",
     "detail": null
   },
   {
     "repo": "langchain-ai/deepagents",
     "url": "https://github.com/langchain-ai/deepagents",
-    "github_stars": 32141,
+    "github_stars": 32153,
     "first_seen": "2026-08-24T21:29:12+00:00",
-    "last_seen": "2026-12-21T16:58:33+00:00",
+    "last_seen": "2026-12-22T15:06:40+00:00",
     "scan_status": "scan_failed",
     "detail": "selected source exceeds scan size limit"
   },
   {
     "repo": "wilsonfreitas/awesome-quant",
     "url": "https://github.com/wilsonfreitas/awesome-quant",
-    "github_stars": 31584,
+    "github_stars": 31641,
     "first_seen": "2026-11-13T15:30:04+00:00",
-    "last_seen": "2026-12-21T16:58:34+00:00",
+    "last_seen": "2026-12-22T15:06:42+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "assafelovic/gpt-researcher",
     "url": "https://github.com/assafelovic/gpt-researcher",
-    "github_stars": 31274,
+    "github_stars": 31286,
     "first_seen": "2026-08-24T21:29:12+00:00",
-    "last_seen": "2026-12-21T16:58:34+00:00",
+    "last_seen": "2026-12-22T15:06:42+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "NVIDIA/SkillSpector",
     "url": "https://github.com/NVIDIA/SkillSpector",
-    "github_stars": 30237,
+    "github_stars": 30316,
     "first_seen": "2026-08-24T21:30:03+00:00",
-    "last_seen": "2026-12-21T16:58:34+00:00",
+    "last_seen": "2026-12-22T15:06:42+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "mlflow/mlflow",
     "url": "https://github.com/mlflow/mlflow",
-    "github_stars": 29320,
+    "github_stars": 29371,
     "first_seen": "2026-08-24T21:29:22+00:00",
-    "last_seen": "2026-12-21T16:58:37+00:00",
+    "last_seen": "2026-12-22T15:06:46+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
@@ -218,63 +218,63 @@
   {
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "github_stars": 21611,
+    "github_stars": 22351,
     "first_seen": "2026-09-15T12:46:25+00:00",
-    "last_seen": "2026-12-21T16:58:44+00:00",
+    "last_seen": "2026-12-22T15:06:52+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "confident-ai/deepeval",
     "url": "https://github.com/confident-ai/deepeval",
-    "github_stars": 20379,
+    "github_stars": 20399,
     "first_seen": "2026-08-24T21:29:54+00:00",
-    "last_seen": "2026-12-21T16:58:54+00:00",
+    "last_seen": "2026-12-22T15:06:52+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "Canner/WrenAI",
     "url": "https://github.com/Canner/WrenAI",
-    "github_stars": 18598,
+    "github_stars": 18604,
     "first_seen": "2026-08-24T21:29:56+00:00",
-    "last_seen": "2026-12-21T16:58:58+00:00",
+    "last_seen": "2026-12-22T15:06:56+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "emcie-co/parlant",
     "url": "https://github.com/emcie-co/parlant",
-    "github_stars": 18426,
+    "github_stars": 18422,
     "first_seen": "2026-08-24T21:29:49+00:00",
-    "last_seen": "2026-12-21T16:58:58+00:00",
+    "last_seen": "2026-12-22T15:06:56+00:00",
     "scan_status": "unknown",
     "detail": null
   },
   {
     "repo": "Arindam200/awesome-ai-apps",
     "url": "https://github.com/Arindam200/awesome-ai-apps",
-    "github_stars": 17335,
+    "github_stars": 17336,
     "first_seen": "2026-08-24T21:30:28+00:00",
-    "last_seen": "2026-12-21T16:59:01+00:00",
+    "last_seen": "2026-12-22T15:06:59+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "cft0808/edict",
     "url": "https://github.com/cft0808/edict",
-    "github_stars": 17185,
+    "github_stars": 17181,
     "first_seen": "2026-08-24T21:30:00+00:00",
-    "last_seen": "2026-12-21T16:59:01+00:00",
+    "last_seen": "2026-12-22T15:06:59+00:00",
     "scan_status": "unknown",
     "detail": null
   },
   {
     "repo": "owainlewis/awesome-artificial-intelligence",
     "url": "https://github.com/owainlewis/awesome-artificial-intelligence",
-    "github_stars": 16976,
+    "github_stars": 16982,
     "first_seen": "2026-08-24T21:30:01+00:00",
-    "last_seen": "2026-12-21T16:59:02+00:00",
+    "last_seen": "2026-12-22T15:06:59+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
@@ -290,81 +290,81 @@
   {
     "repo": "semantica-agi/semantica",
     "url": "https://github.com/semantica-agi/semantica",
-    "github_stars": 15149,
+    "github_stars": 15160,
     "first_seen": "2026-08-24T21:30:52+00:00",
-    "last_seen": "2026-12-21T16:59:13+00:00",
+    "last_seen": "2026-12-22T15:07:08+00:00",
     "scan_status": "unknown",
     "detail": null
   },
   {
     "repo": "OpenByteInc/QuantDinger",
     "url": "https://github.com/OpenByteInc/QuantDinger",
-    "github_stars": 14595,
+    "github_stars": 14609,
     "first_seen": "2026-12-07T20:52:56+00:00",
-    "last_seen": "2026-12-21T16:59:34+00:00",
+    "last_seen": "2026-12-22T15:07:08+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
     "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-    "github_stars": 12814,
+    "github_stars": 12821,
     "first_seen": "2026-08-24T21:30:30+00:00",
-    "last_seen": "2026-12-21T16:59:34+00:00",
+    "last_seen": "2026-12-22T15:07:08+00:00",
     "scan_status": "unknown",
     "detail": null
   },
   {
     "repo": "Arize-ai/phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
-    "github_stars": 12748,
+    "github_stars": 12763,
     "first_seen": "2026-08-24T21:30:38+00:00",
-    "last_seen": "2026-12-21T16:59:39+00:00",
+    "last_seen": "2026-12-22T15:07:14+00:00",
     "scan_status": "scan_failed",
     "detail": "selected source exceeds scan size limit"
   },
   {
     "repo": "yizhiyanhua-ai/fireworks-tech-graph",
     "url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
-    "github_stars": 12232,
+    "github_stars": 12233,
     "first_seen": "2026-08-24T21:30:42+00:00",
-    "last_seen": "2026-12-21T16:59:39+00:00",
+    "last_seen": "2026-12-22T15:07:14+00:00",
     "scan_status": "unknown",
     "detail": null
   },
   {
     "repo": "The-Pocket/PocketFlow",
     "url": "https://github.com/The-Pocket/PocketFlow",
-    "github_stars": 11446,
+    "github_stars": 11449,
     "first_seen": "2026-08-24T21:30:40+00:00",
-    "last_seen": "2026-12-21T16:59:39+00:00",
+    "last_seen": "2026-12-22T15:07:14+00:00",
     "scan_status": "unknown",
-    "detail": null
-  },
-  {
-    "repo": "langchain-ai/open-swe",
-    "url": "https://github.com/langchain-ai/open-swe",
-    "github_stars": 11345,
-    "first_seen": "2026-08-24T21:30:55+00:00",
-    "last_seen": "2026-12-21T16:59:51+00:00",
-    "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "jamwithai/production-agentic-rag-course",
     "url": "https://github.com/jamwithai/production-agentic-rag-course",
-    "github_stars": 11321,
+    "github_stars": 11357,
     "first_seen": "2026-08-24T21:31:03+00:00",
-    "last_seen": "2026-12-21T16:59:51+00:00",
+    "last_seen": "2026-12-22T15:07:14+00:00",
     "scan_status": "excluded_tutorial",
+    "detail": null
+  },
+  {
+    "repo": "langchain-ai/open-swe",
+    "url": "https://github.com/langchain-ai/open-swe",
+    "github_stars": 11347,
+    "first_seen": "2026-08-24T21:30:55+00:00",
+    "last_seen": "2026-12-22T15:07:24+00:00",
+    "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "OpenPipe/ART",
     "url": "https://github.com/OpenPipe/ART",
-    "github_stars": 10956,
+    "github_stars": 10960,
     "first_seen": "2026-08-24T21:30:47+00:00",
-    "last_seen": "2026-12-21T16:59:51+00:00",
+    "last_seen": "2026-12-22T15:07:24+00:00",
     "scan_status": "scan_failed",
     "detail": "GitHub rate limit requires a wait longer than 60 seconds"
   },
@@ -380,27 +380,27 @@
   {
     "repo": "GetBindu/Bindu",
     "url": "https://github.com/GetBindu/Bindu",
-    "github_stars": 9896,
+    "github_stars": 9893,
     "first_seen": "2026-08-24T21:31:01+00:00",
-    "last_seen": "2026-12-21T16:59:54+00:00",
+    "last_seen": "2026-12-22T15:07:24+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "LearningCircuit/local-deep-research",
     "url": "https://github.com/LearningCircuit/local-deep-research",
-    "github_stars": 9855,
+    "github_stars": 9864,
     "first_seen": "2026-08-24T21:30:57+00:00",
-    "last_seen": "2026-12-21T16:59:58+00:00",
+    "last_seen": "2026-12-22T15:07:28+00:00",
     "scan_status": "scan_failed",
     "detail": "selected source exceeds scan size limit"
   },
   {
     "repo": "ai-boost/awesome-prompts",
     "url": "https://github.com/ai-boost/awesome-prompts",
-    "github_stars": 9511,
+    "github_stars": 9520,
     "first_seen": "2026-11-05T15:37:51+00:00",
-    "last_seen": "2026-12-21T17:00:01+00:00",
+    "last_seen": "2026-12-22T15:07:33+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
@@ -416,18 +416,18 @@
   {
     "repo": "xerrors/Yuxi",
     "url": "https://github.com/xerrors/Yuxi",
-    "github_stars": 7866,
+    "github_stars": 7871,
     "first_seen": "2026-08-24T21:31:27+00:00",
-    "last_seen": "2026-12-21T17:00:01+00:00",
+    "last_seen": "2026-12-22T15:07:38+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "traceloop/openllmetry",
     "url": "https://github.com/traceloop/openllmetry",
-    "github_stars": 7589,
+    "github_stars": 7588,
     "first_seen": "2026-08-24T21:31:11+00:00",
-    "last_seen": "2026-12-21T17:00:07+00:00",
+    "last_seen": "2026-12-22T15:07:44+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
@@ -443,18 +443,18 @@
   {
     "repo": "microsoft/agent-governance-toolkit",
     "url": "https://github.com/microsoft/agent-governance-toolkit",
-    "github_stars": 6814,
+    "github_stars": 6839,
     "first_seen": "2026-08-24T21:31:55+00:00",
-    "last_seen": "2026-12-21T17:00:22+00:00",
+    "last_seen": "2026-12-22T15:07:56+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "google/agents-cli",
     "url": "https://github.com/google/agents-cli",
-    "github_stars": 6624,
+    "github_stars": 6631,
     "first_seen": "2026-12-19T13:24:16+00:00",
-    "last_seen": "2026-12-21T17:00:22+00:00",
+    "last_seen": "2026-12-22T15:07:56+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
@@ -481,7 +481,7 @@
     "url": "https://github.com/langchain-ai/chat-langchain",
     "github_stars": 6483,
     "first_seen": "2026-11-20T16:16:01+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:57+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
@@ -490,61 +490,61 @@
     "url": "https://github.com/aymericdamien/TopDeepLearning",
     "github_stars": 6476,
     "first_seen": "2026-08-24T21:31:46+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:57+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "didilili/ai-agents-from-zero",
     "url": "https://github.com/didilili/ai-agents-from-zero",
-    "github_stars": 6459,
+    "github_stars": 6464,
     "first_seen": "2026-08-24T21:33:19+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:57+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "ikaijua/Awesome-AITools",
     "url": "https://github.com/ikaijua/Awesome-AITools",
-    "github_stars": 6456,
+    "github_stars": 6458,
     "first_seen": "2026-08-24T21:31:47+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:58+00:00",
     "scan_status": "excluded_collection",
     "detail": null
   },
   {
     "repo": "wuyoscar/GPT-Image2-Skill",
     "url": "https://github.com/wuyoscar/GPT-Image2-Skill",
-    "github_stars": 6399,
+    "github_stars": 6400,
     "first_seen": "2026-08-24T21:33:02+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:58+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "awarexone/Agentic-Bug-Hunter",
     "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
-    "github_stars": 6375,
+    "github_stars": 6386,
     "first_seen": "2026-09-19T12:00:00+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:58+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
   {
     "repo": "AgentOps-AI/agentops",
     "url": "https://github.com/AgentOps-AI/agentops",
-    "github_stars": 6024,
+    "github_stars": 6029,
     "first_seen": "2026-08-24T21:32:07+00:00",
-    "last_seen": "2026-12-21T17:00:24+00:00",
+    "last_seen": "2026-12-22T15:07:58+00:00",
     "scan_status": "scan_failed",
     "detail": "download exceeds 52428800 bytes"
   },
   {
     "repo": "rllm-org/rllm",
     "url": "https://github.com/rllm-org/rllm",
-    "github_stars": 5953,
+    "github_stars": 5961,
     "first_seen": "2026-08-24T21:31:57+00:00",
-    "last_seen": "2026-12-18T14:01:57+00:00",
+    "last_seen": "2026-12-22T15:07:58+00:00",
     "scan_status": "cataloged_confirmed",
     "detail": null
   },
