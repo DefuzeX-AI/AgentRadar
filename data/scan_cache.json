@@ -1436,12 +1436,12 @@
   },
   "Arindam200/awesome-ai-apps": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T07:44:52Z",
+    "pushed_at": "2026-12-31T07:13:56Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Arize-ai/phoenix": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T15:13:56Z",
+    "pushed_at": "2026-12-31T12:26:28Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "Arvo-AI/aurora": {
@@ -1843,7 +1843,7 @@
   },
   "BerriAI/litellm": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T15:15:21Z",
+    "pushed_at": "2026-12-31T15:21:48Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "Bessouat40/RAGLight": {
@@ -2177,7 +2177,12 @@
           "type": "import"
         },
         {
-          "line": 47,
+          "line": 48,
+          "path": "packages/decepticon/decepticon/middleware/event_logging.py",
+          "type": "import"
+        },
+        {
+          "line": 49,
           "path": "packages/decepticon/decepticon/middleware/event_logging.py",
           "type": "import"
         },
@@ -2382,42 +2387,47 @@
           "type": "import"
         },
         {
-          "line": 10,
+          "line": 11,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 170,
+          "line": 12,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 268,
+          "line": 215,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 291,
+          "line": 313,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 321,
+          "line": 336,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 322,
+          "line": 366,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 365,
+          "line": 367,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
         {
-          "line": 389,
+          "line": 410,
+          "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
+          "type": "import"
+        },
+        {
+          "line": 434,
           "path": "packages/decepticon/tests/unit/middleware/test_event_logging.py",
           "type": "import"
         },
@@ -2622,8 +2632,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "0882c72e5523b00c0d446ff5b0f5dce2d6e5bcf4",
-    "pushed_at": "2026-12-30T15:15:29Z"
+    "head_sha": "020e6371c8df6d0258bd1b52d05c8f49a0d22654",
+    "pushed_at": "2026-12-31T15:27:09Z"
   },
   "BjornMelin/docmind-ai-llm": {
     "analysis": {
@@ -3457,8 +3467,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "d07d3a9301252685ae3c5eeddf837841e2017093",
-    "pushed_at": "2026-12-30T03:48:33Z"
+    "head_sha": "93af5d643d6e0c53c38e93969c0f9d7244d5b570",
+    "pushed_at": "2026-12-31T03:07:00Z"
   },
   "ChaitanyaEswarRajeshJakki/gemini-youtube-automation": {
     "analysis": {
@@ -10602,7 +10612,7 @@
   },
   "LearningCircuit/local-deep-research": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T15:13:55Z",
+    "pushed_at": "2026-12-31T15:22:52Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "LegalQuants/lq-ai": {
@@ -13567,8 +13577,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "ce87116417b034365eca9e9b06a1ba6d185d35b0",
-    "pushed_at": "2026-12-29T19:33:14Z"
+    "head_sha": "7a8c3264ea5d240b564176ea1024aad6e1f00950",
+    "pushed_at": "2026-12-31T05:20:12Z"
   },
   "NVlabs/SpatialClaw": {
     "analysis": {
@@ -15243,8 +15253,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "b6ea67362dfb15b6c49c484b9bdfee40bedeae68",
-    "pushed_at": "2026-12-29T16:19:57Z"
+    "head_sha": "951a79db49155686005246b0db2a0851501fcde2",
+    "pushed_at": "2026-12-31T04:30:43Z"
   },
   "OpenDCAI/One-Eval": {
     "analysis": {
@@ -21180,8 +21190,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "0c5ac1debdabd232af209e682ade6c53cc8fd7e8",
-    "pushed_at": "2026-12-30T08:33:12Z"
+    "head_sha": "52e7ad6969d751db258e2026dcb756fe8e083bec",
+    "pushed_at": "2026-12-31T08:33:11Z"
   },
   "ai-christianson/RA.Aid": {
     "analysis": {
@@ -22872,7 +22882,7 @@
   },
   "anbeime/skill": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T02:11:00Z",
+    "pushed_at": "2026-12-31T02:11:25Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "aneasystone/github-trending": {
@@ -26803,7 +26813,7 @@
   },
   "bytedance/deer-flow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T14:23:19Z",
+    "pushed_at": "2026-12-31T13:56:12Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "cft0808/edict": {
@@ -31747,7 +31757,7 @@
   },
   "future-agi/future-agi": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T15:17:33Z",
+    "pushed_at": "2026-12-31T15:26:41Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "fzn0x/watchtower": {
@@ -32029,8 +32039,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "6512b0f4e495d2f98de3f91ef2ea174ccfac3876",
-    "pushed_at": "2026-12-30T11:26:19Z"
+    "head_sha": "f406e9281278a8ee75cdd4b59c73b07d2ec9484a",
+    "pushed_at": "2026-12-31T11:29:49Z"
   },
   "getzep/zep": {
     "analyzer_version": 1,
@@ -33929,7 +33939,7 @@
   },
   "hindsightai/hindsight": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T15:11:15Z",
+    "pushed_at": "2026-12-30T22:20:46Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "hinthornw/trustcall": {
@@ -35109,8 +35119,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "c5f102c8fe302052f32e05fb5234e3f7dca1f451",
-    "pushed_at": "2026-12-29T14:58:49Z"
+    "head_sha": "a198e40d6f3a5723fa4086a8ada4fb27c12bef41",
+    "pushed_at": "2026-12-31T13:43:28Z"
   },
   "ilsilfverskiold/Awesome-LLM-Resources-List": {
     "analysis": {
@@ -40406,7 +40416,7 @@
   },
   "langchain-ai/deepagents": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T11:48:15Z",
+    "pushed_at": "2026-12-31T10:47:08Z",
     "scan_error": "selected source exceeds scan size limit"
   },
   "langchain-ai/langchain": {
@@ -41525,8 +41535,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "637122efe78a78436d97839227bbd2100c26db33",
-    "pushed_at": "2026-12-30T08:09:49Z"
+    "head_sha": "08101315df9fb128c463ca30402b4764b51258a9",
+    "pushed_at": "2026-12-31T08:10:10Z"
   },
   "langchain-ai/langchain-aws": {
     "analysis": {
@@ -50229,8 +50239,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "8f0eb9294b76c888c3b7398aedda3daa03ac055e",
-    "pushed_at": "2026-12-30T03:39:14Z"
+    "head_sha": "72319860b86fce92239489bb278d7f775cb6d9af",
+    "pushed_at": "2026-12-31T10:45:15Z"
   },
   "langchain-ai/langgraph-bigtool": {
     "analysis": {
@@ -51973,7 +51983,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "ce57f18cbc6037d6b58360d9af488c0ecc472c74",
-    "pushed_at": "2026-12-30T14:18:24Z"
+    "pushed_at": "2026-12-31T14:18:18Z"
   },
   "langchain-ai/openevals": {
     "analysis": {
@@ -57422,7 +57432,7 @@
   },
   "mlflow/mlflow": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T15:07:26Z",
+    "pushed_at": "2026-12-31T14:53:42Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "modelscope/easydistill": {
@@ -71207,8 +71217,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "12d3164c5bd98e8f2a39f456e51a4c61185cdb6a",
-    "pushed_at": "2026-12-30T13:52:02Z"
+    "head_sha": "a99820885e2b661d5acc1d0b5f5f1e924e7c83a5",
+    "pushed_at": "2026-12-30T15:32:25Z"
   },
   "trpc-group/trpc-agent-python": {
     "analysis": {
@@ -73529,8 +73539,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "bbd014559ad1aad2199b1aa6a942abc366174e9d",
-    "pushed_at": "2026-12-29T07:41:06Z"
+    "head_sha": "ab6c1de9db60eee0356dd7268b104e346b626e24",
+    "pushed_at": "2026-12-30T18:07:37Z"
   },
   "vndee/llm-sandbox": {
     "analysis": {
@@ -73575,7 +73585,7 @@
   },
   "volcengine/OpenViking": {
     "analyzer_version": 1,
-    "pushed_at": "2026-12-30T14:54:16Z",
+    "pushed_at": "2026-12-31T14:40:12Z",
     "scan_error": "download exceeds 52428800 bytes"
   },
   "vstorm-co/full-stack-ai-agent-template": {
@@ -74776,7 +74786,7 @@
     },
     "analyzer_version": 1,
     "head_sha": "c285428fce3da53b9a3b0c5ef3594310046a2b52",
-    "pushed_at": "2026-12-30T01:02:42Z"
+    "pushed_at": "2026-12-31T01:02:27Z"
   },
   "wjayesh/mahilo": {
     "analysis": {
@@ -75251,6 +75261,7 @@
         "LANGFUSE_SECRET_KEY",
         "MINIO_SECRET_KEY",
         "NOTION_API_KEY",
+        "SILICONFLOW_API_KEY",
         "YUXI_LOAD_API_KEY"
       ],
       "langgraph_dependency": true,
@@ -75271,7 +75282,7 @@
           "type": "import"
         },
         {
-          "line": 11,
+          "line": 12,
           "path": "backend/test/e2e/test_permission_revocation_e2e.py",
           "type": "import"
         },
@@ -75441,12 +75452,12 @@
           "type": "import"
         },
         {
-          "line": 379,
+          "line": 383,
           "path": "backend/test/unit/middlewares/test_runtime_authorization.py",
           "type": "import"
         },
         {
-          "line": 409,
+          "line": 413,
           "path": "backend/test/unit/middlewares/test_runtime_authorization.py",
           "type": "import"
         },
@@ -75717,8 +75728,8 @@
       "tutorial_only": false
     },
     "analyzer_version": 1,
-    "head_sha": "b45011ce04acc767b884883f3591b24d50cb5438",
-    "pushed_at": "2026-12-29T18:05:30Z"
+    "head_sha": "40615b5c2fe5df2daed467cb6dd90e170d2c0385",
+    "pushed_at": "2026-12-31T11:13:18Z"
   },
   "xiongQvQ/AI_Find_Customer": {
     "analysis": {

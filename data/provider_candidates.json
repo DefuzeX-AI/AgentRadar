@@ -740,7 +740,8 @@
   {
     "signal": "SILICONFLOW_API_KEY",
     "repositories": [
-      "BitterSecurity/Decepticon"
+      "BitterSecurity/Decepticon",
+      "xerrors/Yuxi"
     ]
   },
   {
